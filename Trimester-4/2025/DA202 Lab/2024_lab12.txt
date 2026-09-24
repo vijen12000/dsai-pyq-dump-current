@@ -1,0 +1,30 @@
+Question 1
+
+Write a program that:
+
+Creates an array of integers with a size of 5.
+Allows the user to input values for each index of the array.
+Prompts the user to access an index of the array and handles the ArrayIndexOutOfBoundsException if the index is invalid.
+
+
+
+
+Question 2
+
+Write a program that:
+
+Reads two integers from the user.
+Includes a method calculateResult() that performs the division of the two numbers and 
+throws ArithmeticException or NumberFormatException.
+Handles the exceptions in the main method using try-catch.
+
+
+
+
+Question 3
+
+Write a program that:
+
+Attempts to open a file named example.txt for reading.
+Handles a FileNotFoundException if the file does not exist.
+Includes a finally block to close the file (if it was successfully opened) or display a message if the file was not found.

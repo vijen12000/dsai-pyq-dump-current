@@ -1,0 +1,17 @@
+Q. 1: Write a program in JAVA to print "Hello World".
+Q. 2: Write a program to take input from the console and print output to the consol.
+Q. 3: Find minimum and maximum element in a given sequence of integers.
+Q. 4: Sort a given sequence of intergers in ascending order.
+Q. 5: Find average, median and stardard deviation of a sequence of integers.
+_____________________________________________________---------------------------
+Lab 2 problems
+
+Check if a Number is Positive, Negative, or Zero
+Check if a Number is Even or Odd
+Compare 3 numbers to find max
+calculator: Read two integer or float operands from console (terminal), read a character operator ( +,-, *, /), and perform the required operation based on the operator.
+Check if a Year is a Leap Year
+Print Numbers from 1 to 10
+Print Multiplication Table of a Given Number
+Sum of the First N Natural Numbers
+Factorial

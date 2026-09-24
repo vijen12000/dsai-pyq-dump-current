@@ -1,0 +1,91 @@
+Question 1: Nested Switch Practice
+Write a program that:
+
+1. Reads two integers `count` and `target`.
+2. Uses a nested switch statement:
+
+   - Outer switch on `count` with cases 1, 2, and default.
+   - Inner switch on `target` with cases 0 and 1.
+3. Prints a meaningful message for each combination of `count` and `target`.
+4. Includes break statements to avoid fall-through.
+
+Example Input:
+count = 2, target = 1
+
+Expected Output:
+Inside case 2, target 1
+
+---
+
+Question 2: While Loop Countdown
+Write a program that:
+
+1. Initializes an integer `n` from user input.
+2. Uses a while loop to print all numbers from `n` down to 1.
+3. After the loop finishes, print "Liftoff!".
+
+Example Input:
+n = 5
+
+Expected Output:
+5
+4
+3
+2
+1
+Liftoff!
+
+---
+
+Question 3: Do-While Execution
+Write a program that:
+
+1. Reads an integer `n` from the user.
+2. Uses a do-while loop to print "Processing..." at least once.
+3. Loop continues while `n` is greater than 0, decrementing `n` each iteration.
+
+Example Input:
+n = 0
+
+Expected Output:
+Processing...
+
+---
+
+Question 4: Nested Loops
+Write a program that prints the following pattern using nested loops (for + while):
+1
+2 1
+3 2 1
+4 3 2 1
+
+* Outer loop controls the number of rows.
+* Inner loop prints numbers counting down to 1.
+
+---
+
+Question 5: Jump Statements Practice
+Write a program that:
+
+1. Loops `i` from 1 to 10 using a for loop.
+2. Skips printing `i` if it is divisible by 3 using continue.
+3. Stops the loop entirely if `i` reaches 8 using break.
+4. Prints the remaining numbers.
+
+Expected Output:
+1 2 4 5 7
+
+---
+
+Question 6: User-Defined Loop Exit Condition
+Write a program that:
+
+1. Uses a while loop to read integers from the user.
+2. Continues looping until the user enters -1.
+3. Prints the sum of all entered positive integers (ignore negative numbers except the exit signal).
+
+Example Input:
+5 3 8 -1
+
+Expected Output:
+Sum = 16

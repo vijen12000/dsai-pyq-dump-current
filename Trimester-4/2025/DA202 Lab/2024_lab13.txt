@@ -1,0 +1,2 @@
+Q1. Implement 9 threads apart from the main thread (total 10 threads) each performing a different string print.
+Q2. Validate whether a input number is prime or not using a multithreaded program.

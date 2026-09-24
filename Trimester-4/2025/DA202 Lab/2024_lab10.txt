@@ -1,0 +1,160 @@
+class LinkedList {
+
+  // create an object of Node class
+  // represent the head of the linked list
+  Node head;
+
+  // static inner class
+  static class Node {
+    int value;
+
+    // connect each node to next node
+    Node next;
+
+    Node(int d) {
+      value = d;
+      next = null;
+    }
+  }
+
+  public static void main(String[] args) {
+
+    // create an object of LinkedList
+    LinkedList linkedList = new LinkedList();
+
+    // assign values to each linked list node
+    linkedList.head = new Node(1);
+    Node second = new Node(2);
+    Node third = new Node(3);
+
+    // connect each node of linked list to next node
+    linkedList.head.next = second;
+    second.next = third;
+
+    // printing node-value
+    System.out.print("LinkedList: ");
+    while (linkedList.head != null) {
+      System.out.print(linkedList.head.value + " ");
+      linkedList.head = linkedList.head.next;
+    }
+  }
+}
+
+------------------------------------------
+  
+// Java program to implement 
+// a Singly Linked List 
+public class LinkedList { 
+  
+    Node head; // head of list 
+  
+    // Linked list Node. 
+    // This inner class is made static 
+    // so that main() can access it 
+    static class Node { 
+  
+        int data; 
+        Node next; 
+  
+        // Constructor 
+        Node(int d) 
+        { 
+            data = d; 
+            next = null; 
+        } 
+    } 
+  
+    // Method to insert a new node 
+    public static LinkedList insert(LinkedList list, int data) 
+    { 
+        // Create a new node with given data 
+        Node new_node = new Node(data); 
+        
+  
+        // If the Linked List is empty, 
+        // then make the new node as head 
+        if (list.head == null) { 
+            list.head = new_node; 
+        } 
+        else { 
+            // Else traverse till the last node 
+            // and insert the new_node there 
+            Node last = list.head; 
+            while (last.next != null) { 
+                last = last.next; 
+            } 
+  
+            // Insert the new_node at last node 
+            last.next = new_node; 
+        } 
+  
+        // Return the list by head 
+        return list; 
+    } 
+  
+    // Method to print the LinkedList. 
+    public static void printList(LinkedList list) 
+    { 
+        Node currNode = list.head; 
+   
+        System.out.print("LinkedList: "); 
+   
+        // Traverse through the LinkedList 
+        while (currNode != null) { 
+            // Print the data at current node 
+            System.out.print(currNode.data + " "); 
+   
+            // Go to next node 
+            currNode = currNode.next; 
+        } 
+    } 
+   
+    // Driver code 
+    public static void main(String[] args) 
+    { 
+        /* Start with the empty list. */
+        LinkedList list = new LinkedList(); 
+  
+        // 
+        // ******INSERTION****** 
+        // 
+  
+        // Insert the values 
+        list = insert(list, 1); 
+        list = insert(list, 2); 
+        list = insert(list, 3); 
+        list = insert(list, 4); 
+        list = insert(list, 5); 
+        list = insert(list, 6); 
+        list = insert(list, 7); 
+        list = insert(list, 8); 
+  
+        // Print the LinkedList 
+        printList(list); 
+    } 
+} 
+
+Stack   INSERTION AND DELETION ONLY ON TOP
+
+
+9
+6 
+3
+4
+5
+
+QUEUE: DELETION AT FRONT, INSERTION AT THE REAR/END
+
+      4 5 6 7 8 9 10 
+    front   head->[C]->[D] ->[E] ->[F]->[G]->[H]-> null    end  / rear
+                                             TAIL
+    DELETE  head->[D] ->[E] ->[F]->[G]->[H]-> null
+                                        TAIL
+    DELETE  head->[E] ->[F]->[G]->[H]-> null  
+                                  TAIL
+                                    
+    ADD S   head->[E] ->[F]->[G]->[H]-> [S]->null
+                                         TAIL                 
+             TAIL.NEXT = NODE(S)
+             TAIL = TAIL.next
+                                        

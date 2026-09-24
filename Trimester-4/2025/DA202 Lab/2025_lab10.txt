@@ -1,0 +1,172 @@
+Lab Programming Questions – Inheritance & Method Overriding (Real-Life Based)
+
+------------------------------------------------------------
+Question 1: Employee Hierarchy – Using Superclass Reference
+------------------------------------------------------------
+Write a program to demonstrate how a superclass reference can point to a subclass object in an employee system.
+
+1. Create a class Employee with:
+   - String name
+   - double baseSalary
+   - Method void showDetails() to print name and base salary.
+
+2. Create a subclass Manager that extends Employee and adds:
+   - double bonus
+   - Method void showDetails() to print all three details.
+
+3. In main():
+   - Create both Employee and Manager objects.
+   - Use an Employee reference to refer to the Manager object and call showDetails().
+
+Expected Output:
+Employee Details:
+Name: Rahul, Base Salary: 50000.0
+Manager Details:
+Name: Rahul, Base Salary: 50000.0, Bonus: 15000.0
+
+Concept Tested: Superclass reference referring to subclass object; method accessibility.
+
+
+------------------------------------------------------------
+Question 2: Product Pricing – Using super Constructor
+------------------------------------------------------------
+Create a shopping system where subclass constructors call the superclass constructor using super.
+
+1. Create a superclass Product with:
+   - String name, double price
+   - Constructor Product(String n, double p)
+   - Method void display() to print product info.
+
+2. Create a subclass DiscountedProduct extending Product with:
+   - double discountPercent
+   - Constructor DiscountedProduct(String n, double p, double d) that calls super(n, p) and sets discount.
+   - Override display() to also print discounted price.
+
+Example Input:
+Name = "Laptop", Price = 60000, Discount = 10%
+
+Expected Output:
+Product: Laptop
+Original Price: ₹60000.0
+Discounted Price: ₹54000.0
+
+Concept Tested: Constructor chaining using super and overriding display method.
+
+
+------------------------------------------------------------
+Question 3: Vehicle Speed Tracking – Accessing Hidden Variables
+------------------------------------------------------------
+Write a program that uses super to access a hidden variable from a superclass.
+
+1. Create a superclass Vehicle with:
+   - int speed = 60
+   - Method void showSpeed() that prints "Base speed: 60 km/h"
+
+2. Create subclass Car extending Vehicle that has:
+   - int speed = 120
+   - Method void showSpeed() printing both base and current speed using super.speed.
+
+Expected Output:
+Base speed: 60 km/h
+Car speed: 120 km/h
+
+Concept Tested: Using super to access superclass variable with same name.
+
+
+------------------------------------------------------------
+Question 4: Bank Account System – Method Overriding
+------------------------------------------------------------
+Demonstrate method overriding using a banking example.
+
+1. Create a class BankAccount with:
+   - double balance
+   - void displayBalance() → prints "Account Balance: ₹<balance>"
+
+2. Create subclass SavingsAccount extending BankAccount with:
+   - double interestRate
+   - Override displayBalance() to show balance and interest rate.
+   - Use super.displayBalance() to print parent’s info first.
+
+Example Input:
+Balance = 10000, Interest = 4.5%
+
+Expected Output:
+Account Balance: ₹10000.0
+Interest Rate: 4.5%
+
+Concept Tested: Overriding and invoking superclass method using super.
+
+
+------------------------------------------------------------
+Question 5: Online Store – Overloading vs Overriding
+------------------------------------------------------------
+Show the difference between method overloading and overriding in an online shopping context.
+
+1. Create class Cart with:
+   - void addItem() → prints "Item added to cart."
+
+2. Create subclass SpecialCart that:
+   - Overrides addItem() to print "Special item added with gift wrap!"
+   - Adds overloaded method addItem(String item) printing "Added <item> to cart."
+
+3. In main(), call all versions.
+
+Expected Output:
+Item added to cart.
+Special item added with gift wrap!
+Added Laptop to cart.
+
+Concept Tested: Difference between overriding (same signature) and overloading (different parameters).
+
+
+------------------------------------------------------------
+Question 6: Travel Booking – Dynamic Method Dispatch
+--------------------------------------------------------b ----
+Simulate a dynamic booking system using dynamic method dispatch.
+
+1. Create a superclass Booking with method void confirm() printing "Generic booking confirmed."
+2. Create subclass FlightBooking printing "Flight booking confirmed."
+3. Create subclass HotelBooking printing "Hotel booking confirmed."
+4. In main(), declare a Booking reference and make it refer to different subclass objects one by one.
+
+Expected Output:
+Generic booking confirmed.
+Flight booking confirmed.
+Hotel booking confirmed.
+
+Concept Tested: Dynamic method dispatch – method calls resolved at runtime.
+
+
+------------------------------------------------------------
+Question 7: Smart Device – Multilevel Inheritance
+------------------------------------------------------------
+Model a smart device hierarchy using multilevel inheritance.
+
+1. Class Device → void powerOn() prints "Device powered on."
+2. Class Phone extends Device → void connectNetwork() prints "Phone connected to network."
+3. Class SmartPhone extends Phone → void useApp() prints "Using smartphone app."
+4. In main(), create SmartPhone object and call all methods.
+
+Expected Output:
+Device powered on.
+Phone connected to network.
+Using smartphone app.
+
+Concept Tested: Multilevel inheritance and inherited method chaining.
+
+
+------------------------------------------------------------
+Question 8 (Bonus): Delivery Service Polymorphism
+------------------------------------------------------------
+Demonstrate polymorphism in a delivery system.
+
+1. Create a class Delivery with method void deliver() printing "Delivering package".
+2. Create subclasses DroneDelivery, BikeDelivery, TruckDelivery each overriding deliver() with unique messages.
+3. In main(), store all objects in a Delivery[] array and iterate through it, calling deliver() on each.
+
+Expected Output:
+Delivering by drone
+Delivering by bike
+Delivering by truck
+
+Concept Tested: Polymorphism using method overriding and superclass reference arrays.

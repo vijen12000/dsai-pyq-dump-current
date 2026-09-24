@@ -1,0 +1,79 @@
+Java Lab – Week 4
+
+---
+
+Q1. Read and Print an Integer
+Write a program to read an integer from the user and print it.
+
+Sample Input:
+N = 25
+
+Expected Output:
+You entered: 25
+
+---
+
+Q2. Read Two Integers and Print Sum
+Write a program to read two integers from the user and print their sum.
+
+Sample Input:
+A = 7, B = 12
+
+Expected Output:
+Sum = 19
+
+---
+
+Q3. Print Elements of an Array
+Write a program to store 5 integers in an array and print them.
+
+Sample Array:
+[10, 20, 30, 40, 50]
+
+Expected Output:
+10 20 30 40 50
+
+---
+
+Q4. Sum of Array Elements
+Write a program to store 5 integers in an array and print their sum.
+
+Sample Array:
+[2, 4, 6, 8, 10]
+
+Expected Output:
+Sum = 30
+
+---
+
+Q5. Print Array in Reverse Order
+Write a program to store 6 integers in an array and print all elements in reverse order.
+
+Sample Array:
+[5, 10, 15, 20, 25, 30]
+
+Expected Output:
+30 25 20 15 10 5
+
+---
+
+Q6. Average of Array Elements 
+Write a program to store 5 integers in an array and calculate their average.
+
+Sample Array:
+[12, 18, 24, 30, 36]
+
+Expected Output:
+Average = 24.0
+
+---
+
+Q7. Count Numbers Greater than Average
+Write a program to store 5 integers in an array, calculate the average, and count how many numbers are greater than the average.
+
+Sample Array:
+[10, 20, 30, 40, 50]
+
+Expected Output:
+Average = 30.0
+Numbers greater than average = 2

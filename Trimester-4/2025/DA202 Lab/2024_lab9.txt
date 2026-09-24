@@ -1,0 +1,22 @@
+Question 1: 
+Implement a simple Stack class in Java using an integer array and private variables for top and maxSize. 
+Implement push(), pop(), and display() methods. 
+The stack should follow LIFO (Last In, First Out) principles. 
+Demonstrate the stack operations in the main() method.
+
+
+Question 2:
+Demonstrate function overloading by implementing a Calculator class that provides overloaded methods add(). 
+Create multiple versions of add() that:
+Take two integers and print their sum.
+Take two doubles and print their sum.
+Take three integers and print their sum.
+Write a main() method to test all three versions of the add() method and print their results.
+
+
+Question 3:
+Create a Person class with private attributes name and age. 
+Use public getter and setter methods to access and modify these private variables. 
+In the main method, create an object of Person, set the name and age using the setter methods, 
+and then display them using the getter methods. 
+Ensure that the age cannot be set to a negative value (add validation in the setter method).

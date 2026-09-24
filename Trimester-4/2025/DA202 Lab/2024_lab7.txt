@@ -1,0 +1,15 @@
+Q1: Given an integer number, print its binary representation using while loop.
+Q2: Given an integer number, check and print whether it is palindrome or not, using while loop.
+Q3:Write a program that takes two integers as input and calculate the sum of even and odd numbers between them using for loop.
+
+num =12345    457    12321
+54321         754    12321
+reverse =0
+digit
+while(num> 0 )
+        {
+                digit = num %10;    4 3 2 1
+                reverse = reversr*10 digit     50+    4  54321
+                num = num/10        1
+        }
+

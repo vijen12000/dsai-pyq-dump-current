@@ -1,0 +1,24 @@
+Question 1: Create a class Car that represents a car with attributes make, model, and year. 
+            Write a constructor that takes no arguments and sets default values for each attribute. 
+            Include a method to display the car's details. 
+            Create an object of the Car class using the no-argument constructor and display its details.
+
+
+Question 2: Define a Simple Class with a Constructor:   
+            Create a class Book with attributes title, author, and price.
+            Write a constructor that initializes these attributes.
+            Instantiate an object of Book and print its details.
+
+
+Question 3: Define a Class to Calculate Discounted Price:
+            Create a class Product with attributes productName, price, and discountRate.
+            Write a constructor to initialize these fields.
+            Write a method calculateDiscountedPrice to return the price after applying the discount.
+            Instantiate a few products and print their discounted prices.
+
+
+Question 4: Create a Class with Multiple Objects:
+             Design a class Student with attributes name and score.
+             Write a constructor to initialize these values.
+             Create multiple Student objects and write a method to print the name of the student with the highest score.  
+                 

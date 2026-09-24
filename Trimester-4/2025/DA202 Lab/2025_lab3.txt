@@ -1,0 +1,81 @@
+Java Lab – Week 3 (Loops & Conditional Statements)
+
+---
+
+Q1. Sum of First 1000 Natural Numbers 
+Write a program to calculate the sum of the first 1000 natural numbers using a loop.
+
+Formula to calculate:
+Sum = 1 + 2 + 3 + ... + 1000
+
+Sample Input: N = 1000
+Expected Output:
+Sum = 500500
+
+---
+
+Q2. Check Prime Number
+Write a program to check whether a given number is prime. A prime number is greater than 1 and has no divisors other than 1 and itself.
+
+Sample Input 1: num = 29
+Expected Output:
+Prime Number
+
+Sample Input 2: num = 50
+Expected Output:
+Not a Prime Number
+
+---
+
+Q3. Sum of Numbers Divisible by 5 or 7 Between 1000 and 2000
+Write a program to calculate the sum of all numbers from 1000 to 2000 which are divisible by either 5 or 7 .
+
+Sample Input: Start = 1000, End = 2000
+Expected Output:
+Sum = 428424
+
+---
+
+Q4. Sum of All Prime Numbers Less Than 1000 
+Write a program to calculate the sum of all prime numbers less than 1000.
+
+Sample Input: N = 1000
+Expected Output:
+Sum = 76127
+
+---
+
+Q5. Fibonacci Series and Its Sum 
+Write a program to generate the first N Fibonacci numbers and calculate their sum. The Fibonacci sequence is defined as:
+
+* F1 = 0, F2 = 1
+* Fn = Fn-1 + Fn-2 (for n > 2)
+
+Sample Input 1: N = 10
+Expected Output:
+Fibonacci Sequence: 0 1 1 2 3 5 8 13 21 34
+Sum = 88
+
+Sample Input 2: N = 15
+Expected Output:
+Fibonacci Sequence: 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377
+Sum = 986
+
+---
+
+Q6. Print Floyd’s Triangle
+Write a program to print the first N rows of Floyd’s Triangle using a for loop. Floyd’s Triangle is a triangular pattern of numbers, filled row-wise.
+
+Sample Input 1: N = 5
+Expected Output:
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
+
+Sample Input 2: N = 3
+Expected Output:
+1
+2 3
+4 5 6

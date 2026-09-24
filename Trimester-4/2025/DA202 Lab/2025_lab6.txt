@@ -1,0 +1,58 @@
+Java Lab – Week 6 
+
+Q1. Counting Frequencies of All Elements
+Write a program to read n integers and print the frequency of each number in the array.
+
+Sample Input:
+[2, 3, 2, 4, 3]
+
+Expected Output:
+2 :- 2
+3 :- 2
+4 :- 1
+
+---
+
+Q2. Finding First Duplicate
+Write a program to read n integers and print the first number that occurs more than once.
+
+Sample Input:
+[4, 5, 2, 4, 3, 5]
+
+Expected Output:
+4
+
+---
+
+Q3. Finding the Number That Occurs Most Frequently
+Write a program to read n integers and print the number which occurs most frequently.
+
+Sample Input:
+[1, 2, 2, 3, 1, 2]
+
+Expected Output:
+2
+
+---
+
+Q4. Finding Numbers Appearing Exactly Twice
+Write a program to read n integers and print the count of numbers appearing exactly twice.
+
+Sample Input:
+[1, 2, 2, 3, 1, 4]
+
+Expected Output:
+2
+
+---
+
+Q5. Tracking First Occurrence Indexes
+Write a program to read n integers and print the first occurrence index of each unique number.
+
+Sample Input:
+[5, 3, 5, 2]
+
+Expected Output:
+5 :- 0
+3 :- 1
+2 :- 3

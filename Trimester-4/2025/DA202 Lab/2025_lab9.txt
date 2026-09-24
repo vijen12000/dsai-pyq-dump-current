@@ -1,0 +1,110 @@
+Lab week 9 
+
+
+Question 1: Create a Real-Life Class
+Write a program to create a class Book that represents a library book.
+Each book has:
+- title, author, and price.
+
+Tasks:
+1. Create a constructor to initialize all values.
+2. Add a method display() to print details of the book.
+3. In main(), create 3 book objects and display their information.
+
+Example Output:
+Title: Atomic Habits | Author: James Clear | Price: 499
+Title: The Alchemist | Author: Paulo Coelho | Price: 350
+Title: Ikigai | Author: Garcia Hector | Price: 299
+
+
+
+-------------
+
+
+Question 2: Multiple Constructors
+Create a class Rectangle that demonstrates constructor overloading.
+
+It should have:
+- Constructor 1: Takes both length and breadth.
+- Constructor 2: Takes only length (square).
+- Constructor 3: No parameters (default 1x1).
+
+Each constructor should calculate and print the area of the shape.
+
+Example Output:
+Rectangle Area = 20
+Square Area = 9
+Default Shape Area = 1
+
+
+
+
+-------------
+
+
+
+Question 3: Iterator-like Class
+Create a class NextElement that stores an integer array.
+It has:
+- A constructor to accept and store an array.
+- A method next() that returns the next element each time it is called.
+- When all elements are already returned, it should return -1 for any further call.
+
+Example Input / Output:
+int[] arr = {10, 20, 30};
+NextElement obj = new NextElement(arr);
+System.out.println(obj.next()); // 10
+System.out.println(obj.next()); // 20
+System.out.println(obj.next()); // 30
+System.out.println(obj.next()); // -1
+
+
+
+
+
+-------------
+
+
+
+Question 4: Bank System – Secure Money Transfer
+Create a class Bank that manages multiple user accounts.
+
+Each account should have:
+- name (String)
+- password (String)
+- balance (double)
+
+Class Requirements:
+1. A method createAccount(String name, String password, double balance) — adds a new account.
+2. A method transfer(String fromName, String toName, double amount, String password) —
+   - Check if both accounts exist.
+   - Verify the password for the sender.
+   - Transfer money only if the sender has enough balance.
+   - Print meaningful success or failure messages.
+3. A method display(String name, String password) — show account balance if password is correct.
+
+In main()
+- Create a Bank object.
+- Add two or more accounts.
+- Perform a transfer between them.
+- Display both balances after the transaction.
+
+Example Input/Output:
+Creating accounts...
+Account Created: Ankit (Balance: 1000)
+Account Created: Riya (Balance: 500)
+
+Attempting transfer...
+Enter fromName: Ankit
+Enter toName: Riya
+Enter password: pass123
+Enter amount: 200
+
+✅ Transfer Successful: 200 transferred from Ankit to Riya.
+Remaining Balance: Ankit = 800, Riya = 700
+
+If wrong password:
+❌ Authentication Failed: Incorrect password.
+
+If insufficient balance:
+⚠️ Transaction Failed: Insufficient funds.

@@ -1,0 +1,183 @@
+Week 2 (If-Else & Loops)
+_______________________________________________________
+Q1. Eligible to Vote
+Write a program to check if a person is eligible to vote. A person is eligible if their age is 18 or above.
+
+Test case 1: 20
+Expected Output: Eligible to Vote
+
+Test case 2: 15
+Expected Output: Not Eligible to Vote
+_______________________________________________________
+Q2. Even or Odd
+Write a program to check whether a given number is even or odd.
+
+Test case 1: 10
+Expected Output: Even Number
+
+Test case 2: 7
+Expected Output: Odd Number
+_______________________________________________________
+Q3. Largest of Two Numbers
+Write a program to compare two numbers and print the largest one.
+
+Test case 1: 25, 40
+Expected Output: Largest = 40
+
+Test case 2: a = 100, b = 55
+Expected Output: Largest = 100
+_______________________________________________________
+Q4. Grade of Student (Multiple if-else)
+Write a program to assign a grade to a student based on marks:
+- Marks ≥ 90 → Grade A
+- Marks ≥ 75 → Grade B
+- Marks ≥ 50 → Grade C
+- Else → Fail
+
+Test case 1: 92
+Expected Output: Grade A
+
+Test case 1: 67
+Expected Output: Grade C
+_______________________________________________________
+Q5. Print 1 to N (for loop)
+Write a program to print numbers from 1 to N using a for loop.
+
+Test case 1:
+Input: N = 5
+Expected Output: 1 2 3 4 5
+
+Test case 2:
+Input: N = 10
+Expected Output:
+1 2 3 4 5 6 7 8 9 10
+
+_______________________________________________________
+Q6. Sum of First N Natural Numbers (for loop)
+Write a program to calculate the sum of the first N natural numbers using a for loop.
+
+Formula to calculate:
+Sum = 1 + 2 + 3 + ... + N
+
+Sample Input 1: N = 5
+Calculation: 1+2+3+4+5 = 15
+Expected Output: Sum = 15
+
+Sample Input 2: N = 10
+Calculation: 1+2+3+4+5+6+7+8+9+10 = 55
+Expected Output:
+Sum = 55
+
+_______________________________________________________
+Q7. Multiplication Table
+Write a program to print the multiplication table of a number N.
+
+Sample Input 1: N = 5
+Expected Output:
+5 × 1 = 5
+5 × 2 = 10
+5 × 3 = 15
+5 × 4 = 20
+5 × 5 = 25
+...
+5 × 10 = 50
+_______________________________________________________
+
+Solution
+
+Q1 
+public class EligibleToVote {
+    public static void main() {
+        int age = 20;  // change input here
+
+        if (age >= 18) {
+            System.out.println("Eligible to Vote");
+        } else {
+            System.out.println("Not Eligible to Vote");
+        }
+    }
+}
+
+
+Q2
+public class EvenOdd {
+    public static void main() {
+        int num = 7;  // change input here
+
+        if (num % 2 == 0) {
+            System.out.println("Even Number");
+        } else {
+            System.out.println("Odd Number");
+        }
+    }
+}
+
+
+Q3
+public class LargestOfTwo {
+    public static void main() {
+        int a = 25;  // first number
+        int b = 40;  // second number
+
+        if (a > b) {
+            System.out.println("Largest = " + a);
+        } else {
+            System.out.println("Largest = " + b);
+        }
+    }
+}
+
+
+Q4
+public class StudentGrade {
+    public static void main() {
+        int marks = 67;  // change input here
+
+        if (marks >= 90) {
+            System.out.println("Grade A");
+        } else if (marks >= 75) {
+            System.out.println("Grade B");
+        } else if (marks >= 50) {
+            System.out.println("Grade C");
+        } else {
+            System.out.println("Fail");
+        }
+    }
+}
+
+Q5
+public class PrintNumbers {
+    public static void main() {
+        int N = 10;  // change input here
+
+        for (int i = 1; i <= N; i++) {
+            System.out.print(i + " ");
+        }
+    }
+}
+
+Q6
+public class SumNaturalNumbers {
+    public static void main() {
+        int N = 10;  // change input here
+        int sum = 0;
+
+        for (int i = 1; i <= N; i++) {
+            sum += i;
+        }
+
+        System.out.println("Sum = " + sum);
+    }
+}
+
+
+Q7
+public class MultiplicationTable {
+    public static void main() {
+        int N = 5;  // change input here
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(N + " × " + i + " = " + (N * i));
+        }
+    }
+}

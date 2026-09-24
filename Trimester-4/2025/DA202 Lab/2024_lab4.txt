@@ -1,0 +1,146 @@
+Q1. Find maximum and second maximum element in an array of intergers.
+Q2. Given an array of intergers, read a number k. k should be greater than 0 and less than length of array. Find kth minimum element in the array.
+Q3. Reverse an array of integers.
+Q4. Given an array of zeros and ones, print the sorted array.
+Q5. Sort a given array of intergers. you can find minimum element in the array, store it, and continue finding next minimums. Find the median after sorting the array.
+Q6. Perform the task given in question 1 using a single for loop.
+Q7. Consider you are given cost of three items in float data type. Print the sum of costs in integer.
+Q8. Consider a float value representing distance in kilometers. Covert the distance to miles using the formula miles = kilometers* 0.621371. Print the result (distance in miles) as an integer value.
+Q9. Take a value representing amount in USD. It should have long data type. Use exchange rate equal to 0.84 (double). Convert the amount to EUR using given conversion rate and print the result.
+Q10. Take a variable of byte data type. Initialize it to 100. Increment it in a loop 50 times and observe the value of the variable.
+
+Q1
+int a [] = {22,33,88,66,54,11};
+         int n = a.length;
+         int max = a[0];  // We will compare elements one by one, starting from the first element. Store the first element in a variable named max
+         int index = 0;   //  (0,      ,n-1)
+         for (int i=0; i<n; i++)  //  iterate array elements from array[1] onwards, if an element is greater than max, update value of max, and note the position i in a variable index.
+            {
+                if (max < a[i])
+                    {
+                       max = a[i];
+                       index = i;
+                    }
+            }
+        // index contains the position of max element
+        // swap max with last element
+        int temp = a[index];
+        a[index] =  a[n-1];
+        a[n-1] = temp;
+
+        // Now a[n-1] holds maximum element of the array a.
+        // Now we need to find maximum element of the remaining array [ 0, n-2]
+        // again start comparing from a[0] 
+        max = a[0];
+        for (int i=0; i<n-1; i++)   // (0, n-2)
+            {
+                if (max < a[i])
+                max = a[i];
+                
+            }
+        // now max holds the second largest element 
+
+        System.out.println("second maximum element:"+ max);
+
+Q2. 
+
+// IN this case, we need to repeat the above logic. So, we put the for loop of finding max inside another loop with small modifications.
+
+int a [] = {22,33,88,66,123,765,234,432,54,11,99};
+         int k = 3;
+         int n = a.length;
+         int max = a[0];  // We will compare elements one by one, starting from the first element. Store the first element in a variable named max
+         int index = 0;   //  (0,      ,n-1)
+         
+         for(int j = 1;j<=k;j++)    
+         {
+             max = a[0];
+             index=0;
+             for (int i=1; i<=n-j; i++)  // Find jth maximum in an iteration
+            {
+                if (max < a[i])
+                    {
+                       max = a[i];
+                       index = i;
+                    }
+            }
+        // index contains the position of jth max element
+        // swap jth max with last element of array under consideration a[0, n-j]
+        int temp = a[index];
+        a[index] =  a[n-j];
+        a[n-j] = temp;
+        for(int l = 0;l<n;l++)
+            System.out.print(a[l]+" ");  // printing array after each iteration
+        System.out.println();
+         }
+        System.out.println(k+ "th maximum element:"+ a[n-k]);  \\ printing kth max element
+
+Q3.
+
+int[] a = {1, 2, 3, 4, 5};
+        int start = 0;
+        int end = a.length - 1;
+
+        // Swap elements from both ends moving towards the center
+        while (start < end) {
+            // Swap the elements
+            int temp = a[start];
+            a[start] = a[end];
+            a[end] = temp;
+
+            // Move the indices
+            start++;
+            end--;
+        }
+        // print the array
+        for( int i =0;i < a.length; i++)
+            System.out.print(a[i]+" ");
+
+Q4. 
+
+        int[] a = {1, 0, 1, 0, 1, 0, 1, 0};
+
+        int countZero = 0;
+        
+        // Count the number of zeros in the array
+
+        for (int i=0;i<a.length;i++ ) 
+        {
+            if (a[i] == 0) 
+            {
+                countZero++;
+            }
+        }
+
+        // Fill the array with the appropriate number of zeros and ones
+
+        for (int i = 0; i < a.length; i++) 
+        {
+            if (i < countZero) 
+            {
+                a[i] = 0;  // Place all zeros first
+            } 
+            else {
+                a[i] = 1;  // Then place all ones
+            }
+        }
+        //print the array
+        for (int i=0; i<a.length; i++)
+            System.out.print(a[i]+" ");
+
+Q5.  
+
+Use solution of Question 2 with k = n-1.
+
+Q10. 
+
+ // Initialize a byte variable to 100
+        byte byteValue = 100;
+
+        // Loop to increment the byte value 50 times
+        for (int i = 1; i <= 50; i++) 
+        {
+            byteValue++;  // Increment the byte value
+            System.out.println("Iteration " + i + ": " + byteValue); // a byte can hold (-128 to 127). So, it wraps around after 127
+            
+        }

@@ -1,0 +1,47 @@
+Question 1:
+
+Create a Java program that defines a superclass Student and subclasses BTechStudent and MTechStudent. 
+Implement the following:
+The Student class should have the following:
+
+Attributes: name, rollNumber
+A constructor that initializes name and rollNumber
+A method displayDetails() that displays the student's details.
+The BTechStudent and MTechStudent subclasses should inherit from Student and have an additional attribute yearOfStudy.
+
+Each subclass should override the displayDetails() method to include the yearOfStudy in the output.
+
+Question 2: 
+
+Create a Java program that defines a superclass Student, and subclasses BTechStudent and MTechStudent. 
+Further extend BTechStudent and MTechStudent to have child classes BTechCSE, BTechEE, MTechCSE, and MTechEE.
+Implement the following:
+
+The Student class should have:
+
+Attributes: name, rollNumber
+A constructor that initializes name and rollNumber
+A method displayDetails() that displays the student's details.
+The BTechStudent and MTechStudent subclasses should have an attribute yearOfStudy.
+
+The BTechCSE, BTechEE, MTechCSE, and MTechEE classes should:
+
+Inherit from BTechStudent or MTechStudent respectively.
+Have a static attribute specialization that is set automatically to "CSE" or "EE".
+Override the displayDetails() method to include the specialization in the output.
+
+
+Question 3:
+
+Use a text file for taking input and output for question 1. 
+Example :: Create a file input.txt.
+Contents of file to read from (name, roll number, year of study):
+Rajiv
+2671321
+2024 
+
+Implement Question 2. Create an object for BTechCSE. 
+Create a file output.txt.
+Write the values of the attributes to the file.
+The contents of the file will be the values of name, roll number, yearOfStudy, and specialization.
+

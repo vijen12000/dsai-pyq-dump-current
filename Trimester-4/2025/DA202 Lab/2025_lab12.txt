@@ -1,0 +1,60 @@
+Java Lab – Exception Handling
+
+------------------------------------------------------------
+Question 1: Safe Calculator – Handling Division Error
+------------------------------------------------------------
+Write a program that safely performs division and prevents the program from crashing when the denominator is zero.
+
+Tasks:
+1. Create a method calculate(int a, int b) that performs a / b inside a try–catch block.
+2. Catch ArithmeticException and print "Division not possible".
+3. Call the method twice in main() (one valid case, one division by zero).
+
+Sample Input:
+a = 50, b = 5
+a = 50, b = 0
+
+Expected Output:
+Result: 10
+Division not possible
+
+------------------------------------------------------------
+Question 2: Library Access – Multiple Catch Ordering
+------------------------------------------------------------
+Write a program to simulate a digital library access system that handles incorrect or missing user IDs.
+
+Tasks:
+1. Inside a try block:
+   - If userId is null → throw new NullPointerException().
+   - If userId is incorrect → throw new IllegalArgumentException().
+2. Add two catch blocks:
+   - First catch IllegalArgumentException.
+   - Then catch Exception.
+3. Print proper messages.
+
+Sample Input:
+userId = null, password = "abc123"
+OR
+userId = "student01", password = "wrongpass"
+
+Expected Output:
+User ID cannot be null
+OR
+Invalid User ID
+
+------------------------------------------------------------
+Question 3: Payment System – Using throw
+------------------------------------------------------------
+Write a program that throws an exception when the payment amount exceeds the wallet balance.
+
+Tasks:
+1. Create a method pay(int wallet, int amount).
+2. If amount > wallet, manually throw new ArithmeticException("Insufficient funds").
+3. Handle it in main() using try–catch.
+4. Print "Payment successful" if no exception occurs.
+
+Sample Input:
+wallet = 1000, amount = 1500
+
+Expected Output:
+Insufficient funds

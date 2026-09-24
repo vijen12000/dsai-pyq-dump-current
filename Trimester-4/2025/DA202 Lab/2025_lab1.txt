@@ -1,0 +1,108 @@
+Java Lab – Week 1 (Basic Programs)
+
+
+For solutions you can refer this drive link: https://drive.google.com/drive/folders/1D7FSHEUucBF6k--tnKiGeKdFualvoHLw
+
+Before referring to solutions, try to solve it yourself
+
+
+Q1. Hello World
+Write a program that prints the string "Hello, World!" to the console.
+
+Sample Input: (no input)
+Expected Output:
+Hello, World!
+
+---
+Q2. Sum of Two Numbers
+Declare two integer variables and assign them fixed values. Calculate and print their sum.
+
+Sample Input 1: a = 15, b = 25
+Expected Output:
+Sum = 40
+
+Sample Input 2: a = 100, b = 200
+Expected Output:
+Sum = 300
+
+---
+Q3. Square and Cube
+Take an integer variable with a fixed value. Print its square and cube.
+
+Sample Input 1: num = 4
+Expected Output:
+Square = 16
+Cube = 64
+
+Sample Input 2: num = 7
+Expected Output:
+Square = 49
+Cube = 343
+
+---
+Q4. Area of Rectangle
+Declare two variables, length and width, and assign them fixed values.
+Then, calculate and print the area of the rectangle.
+
+Sample Input 1: length = 10, width = 6
+Expected Output:
+Area = 60
+
+Sample Input 2: length = 7, width = 3
+Expected Output:
+Area = 21
+
+---
+Q5. Area of Circle
+Declare a variable for the radius of a circle and assign it a fixed value.
+Then, calculate and print the circle's area. (Use a constant value of 3.14159 for PI).
+
+Sample Input 1: radius = 5
+Expected Output:
+Area = 78.53975
+
+Sample Input 2: radius = 10
+Expected Output:
+Area = 314.159
+
+---
+Q6. Fahrenheit to Celsius
+Declare a variable for a temperature in Fahrenheit and assign it a fixed value.
+Convert it to Celsius using the formula: C = (F - 32) * 5 / 9
+
+Sample Input 1: F = 98
+Expected Output:
+Celsius = 36.6667
+
+Sample Input 2: F = 32
+Expected Output:
+Celsius = 0
+
+---
+Q7. Swap Two Numbers
+Declare two variables, x and y, with different fixed values.
+Write the code to swap their values and then print both variables to the console.
+
+Sample Input 1: x = 7, y = 12
+Expected Output:
+After swap: x = 12, y = 7
+
+Sample Input 2: x = 100, y = 25
+Expected Output:
+After swap: x = 25, y = 100
+
+---
+Q8. Simple Interest
+Calculate Simple Interest using the formula: SI = (P * R * T) / 100
+where P = Principal, R = Rate of Interest, T = Time (in years). Use fixed values for P, R, and T.
+
+Sample Input 1: P = 1000, R = 5, T = 2
+Expected Output:
+Simple Interest = 100
+
+Sample Input 2: P = 5000, R = 8, T = 3
+Expected Output:
+Simple Interest = 1200
+
+
+

@@ -1,0 +1,14 @@
+Q1. Print the table of 1-10 in a 10 x 10 array.
+Q2. Print the calender of September 2024 in a 2D array.
+Q3. Consider a queen placed at one of the squares of a chess board. Move the queen to another position.
+Q4. Show matrix multiplication for two 3 x 3 matrices.
+
+    0   1  2  3  4  5  6 7
+0              
+1       0
+2
+3
+4
+5                   Q
+6
+7

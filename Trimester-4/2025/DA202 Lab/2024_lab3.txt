@@ -1,0 +1,19 @@
+Q1: The nth term in an arithmetic progression is represented by an = a + (n-1)d. Read a, d, and n from the terminal.
+ Calculate the sum of the terms of the arithmetic progression till n terms.
+Q2: Given a sorted array of integers, implement binary search to find a given element in the array.
+Q3: Given a number in the range (1, 500), find whether it is a perfect square or not using binaray search.
+Q4: Given the mass of two objects in space, and their distance (all given in standard unit), calculate the Force by which they attract each other.
+Q5: Convert temperature from Celsius to Fahrenheit.
+Q6: Implement basic calculator with general functionality: 
+Read one operand and then keep reading one operator and and operator until a negative number is passed as input and show the progress on the calculations done yet.
+Q7: Read a number n from terminal. Find the square root of n correct upto three decimal places using binary search. (Hint: A logic similar to the logic of Q3 can be used)
+
+
+0,1,...,                               ,99 arr
+22,333,444 ,66
+start = 0              mid = 49                   end = 99       mid = (start+ end)/2     x = 55
+
+                            x == arr(mid)
+                            x  > arr(mid)   start = mid +1     50-99
+                            x  < arr(mid)   end = mid -1       0 - 48
+                             

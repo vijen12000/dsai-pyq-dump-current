@@ -1,0 +1,15 @@
+Q1:
+Write a program that accepts three numbers from the user and checks whether they form a valid triangle. 
+Also, determine if it is an equilateral, isosceles, or scalene triangle using logical operators.
+
+Q2: Write a program that accepts an integer from the user and checks whether it is even or odd using bitwise operators. 
+Also, perform bitwise AND, OR, and XOR on two input numbers.
+
+Q3: Write a program that accepts an integer and uses the ternary operator to determine if the number is positive, negative, or zero.
+
+Q4: Write a program that accepts a number from the user and prints its result after left shifting by 1 and right shifting by 1.
+
+Q5: Write a program that accepts a number from the user and checks if it is a prime number. 
+If not, find and print its factors using arithmetic and conditional operators.
+
+Q6: Consider a queen places at position (2,3) on a 8x8 chessboard, print its valid positions for the next move.
