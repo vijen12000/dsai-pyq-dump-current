@@ -2,13 +2,9 @@
 
 ## **Comprehensive detailed study notes | IIT Guwahati – B.Sc. Data Science & AI**
 
-
-
 IIT lecture material as primary reference
 
 Beginner to advanced
-
-
 
 We will study this subject from absolute zero. Imagine I am explaining it to a five-year-old who has never studied statistics. I will introduce simple examples first, then gradually develop the mathematical concepts, derivations and IIT-level problem-solving techniques.
 
@@ -32,21 +28,16 @@ There is one problem: measuring all 1,000 students will take a lot of time.
 
 So, you randomly select 10 students and measure their heights.
 
-
-
 Suppose their heights are:
 
 $$
-150,\ 145,\ 155,\ 160,\ 148,\ 152,\ 158,\ 147,\ 155,\ 150 
+150,\ 145,\ 155,\ 160,\ 148,\ 152,\ 158,\ 147,\ 155,\ 150
 $$
+
 You calculate their average:
 
-$$
-\bar X=\frac{150+145+155+160+148+152+158+147+155+150}{10} 
-$$
-$$
-\boxed{\bar X=152\text{ cm}} 
-$$
+The sample mean is $\bar X=\frac{150+145+155+160+148+152+158+147+155+150}{10}=152\text{ cm}$.
+
 You now estimate that the average height of all 1,000 students is approximately 152 cm.
 
 But remember:
@@ -114,8 +105,6 @@ Examples:
 
 A sample is a smaller subset selected from the population for analysis.
 
-
-
 | Population                | Sample                  |
 | ------------------------- | ----------------------- |
 | Entire group              | Part of the group       |
@@ -156,11 +145,13 @@ For example, suppose the average income of all customers is unknown.
 We calculate the average income of 100 randomly selected customers.
 
 $$
-\text{Population mean}=\mu 
+\text{Population mean}=\mu
 $$
+
 $$
-\text{Sample mean}=\bar X 
+\text{Sample mean}=\bar X
 $$
+
 Our objective is to use $\bar X$ to estimate $\mu$.
 
 **Remember:**
@@ -179,15 +170,17 @@ Imagine tossing a coin.
 The outcome can be:
 
 $$
-X= \begin{cases} 1 & \text{if Heads}\\ 0 & \text{if Tails} \end{cases} 
+X= \begin{cases} 1 & \text{if Heads}\\ 0 & \text{if Tails} \end{cases}
 $$
+
 Here, $X$ is a random variable because its value depends on a random experiment.
 
 If we toss the coin five times, we obtain:
 
 $$
-X_1,X_2,X_3,X_4,X_5 
+X_1,X_2,X_3,X_4,X_5
 $$
+
 Each $X_i$ represents the outcome of one toss.
 
 ### **What is an IID random sample?**
@@ -200,15 +193,17 @@ IID means:
 Mathematically:
 
 $$
-X_1,X_2,\ldots,X_n \overset{iid}{\sim} F_\theta 
+X_1,X_2,\ldots,X_n \overset{iid}{\sim} F_\theta
 $$
+
 This notation is used extensively in your IIT lecture slides.
 
 For example, if we toss the same fair coin independently five times:
 
 $$
-X_i\sim Bernoulli(0.5) 
+X_i\sim Bernoulli(0.5)
 $$
+
 All five observations are independent and follow the same distribution.
 
 **Why is IID important?**
@@ -222,8 +217,9 @@ Suppose we want to estimate the average marks of 1,000 students.
 We collect a sample and calculate:
 
 $$
-\bar X=75 
+\bar X=75
 $$
+
 There are two ways to report our result.
 
 **Approach 1: Point Estimation**
@@ -231,8 +227,9 @@ There are two ways to report our result.
 We give one specific value:
 
 $$
-\boxed{\hat\mu=75} 
+\boxed{\hat\mu=75}
 $$
+
 This is called a point estimate.
 
 **Approach 2: Interval Estimation**
@@ -240,8 +237,9 @@ This is called a point estimate.
 We provide a range:
 
 $$
-\boxed{72<\mu<78} 
+\boxed{72<\mu<78}
 $$
+
 This is an interval estimate. A confidence interval procedure is designed to provide a specified long-run coverage probability.
 
 We will study confidence intervals in detail later.
@@ -281,69 +279,80 @@ Now imagine that we take thousands of samples and calculate the mean of every sa
 
 The probability distribution of these sample means is called the **Sampling Distribution of the Sample Mean**.
 
-
-
 Mathematically, if:
 
 $$
-X_1,X_2,\ldots,X_n 
+X_1,X_2,\ldots,X_n
 $$
+
 are IID random variables with:
 
 $$
-E(X_i)=\mu 
+E(X_i)=\mu
 $$
+
 and
 
 $$
-Var(X_i)=\sigma^2 
+Var(X_i)=\sigma^2
 $$
+
 then the sample mean is:
 
 $$
-\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i 
+\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i
 $$
+
 Its expected value is:
 
 $$
-E(\bar X)= E\left(\frac{1}{n}\sum_{i=1}^{n}X_i\right) 
+E(\bar X)= E\left(\frac{1}{n}\sum_{i=1}^{n}X_i\right)
 $$
+
 Using the linearity of expectation:
 
 $$
-=\frac{1}{n}\sum_{i=1}^{n}E(X_i) 
+=\frac{1}{n}\sum_{i=1}^{n}E(X_i)
 $$
+
 $$
-=\frac{1}{n}(n\mu) 
+=\frac{1}{n}(n\mu)
 $$
+
 Therefore:
 
 $$
-\boxed{E(\bar X)=\mu} 
+\boxed{E(\bar X)=\mu}
 $$
+
 Its variance is:
 
 $$
-Var(\bar X)=Var\left(\frac{1}{n}\sum_{i=1}^{n}X_i\right) 
+Var(\bar X)=Var\left(\frac{1}{n}\sum_{i=1}^{n}X_i\right)
 $$
+
 Because observations are independent:
 
 $$
-=\frac{1}{n^2}\sum_{i=1}^{n}Var(X_i) 
+=\frac{1}{n^2}\sum_{i=1}^{n}Var(X_i)
 $$
+
 $$
-=\frac{1}{n^2}(n\sigma^2) 
+=\frac{1}{n^2}(n\sigma^2)
 $$
+
 Therefore:
 
 $$
-\boxed{Var(\bar X)=\frac{\sigma^2}{n}} 
+\boxed{Var(\bar X)=\frac{\sigma^2}{n}}
 $$
+
 And its standard deviation is:
 
 $$
-\boxed{SE(\bar X)=\frac{\sigma}{\sqrt n}} 
+\boxed{SE(\bar X)=\frac{\sigma}{\sqrt n}}
 $$
+
 This is called the **Standard Error of the Sample Mean**.
 
 ### **Why does sample size matter?**
@@ -370,13 +379,15 @@ Assuming population standard deviation is 10.
 The Central Limit Theorem tells us that, under suitable conditions, the standardized sample mean approaches a standard normal distribution as sample size increases.
 
 $$
-Z=\frac{\bar X-\mu}{\sigma/\sqrt n} 
+Z=\frac{\bar X-\mu}{\sigma/\sqrt n}
 $$
+
 For sufficiently large $n$:
 
 $$
-\boxed{Z\overset{approx}{\sim}N(0,1)} 
+\boxed{Z\overset{approx}{\sim}N(0,1)}
 $$
+
 Important points:
 
 - The original population need not be normally distributed.
@@ -398,8 +409,9 @@ You randomly pick 100 chocolates and find that 30 are red.
 Your estimated proportion of red chocolates is:
 
 $$
-\hat p=\frac{30}{100}=0.30 
+\hat p=\frac{30}{100}=0.30
 $$
+
 You estimate that 30% of all chocolates are red.
 
 This is called **Estimation**.
@@ -413,13 +425,15 @@ Point estimation is a method of estimating an unknown population parameter using
 For example:
 
 $$
-\text{Unknown population mean}=\mu 
+\text{Unknown population mean}=\mu
 $$
+
 We use:
 
 $$
-\boxed{\hat\mu=\bar X} 
+\boxed{\hat\mu=\bar X}
 $$
+
 Here:
 
 - $\mu$ is the unknown population mean.
@@ -435,27 +449,31 @@ This distinction is frequently tested.
 Suppose:
 
 $$
-X_1,X_2,X_3,X_4,X_5 
+X_1,X_2,X_3,X_4,X_5
 $$
+
 are random observations.
 
 The estimator is:
 
 $$
-\bar X=\frac{X_1+X_2+X_3+X_4+X_5}{5} 
+\bar X=\frac{X_1+X_2+X_3+X_4+X_5}{5}
 $$
+
 Notice that it is a random variable because the observations have not yet been observed.
 
 Now suppose the actual observations are:
 
 $$
-10,20,30,40,50 
+10,20,30,40,50
 $$
+
 Then:
 
 $$
-\bar x=\frac{10+20+30+40+50}{5}=30 
+\bar x=\frac{10+20+30+40+50}{5}=30
 $$
+
 | Estimator             | Estimate                 |
 | --------------------- | ------------------------ |
 | Random variable       | Observed numerical value |
@@ -476,18 +494,21 @@ $$
 The sample mean is:
 
 $$
-\boxed{\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i} 
+\boxed{\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i}
 $$
+
 The unbiased sample variance is:
 
 $$
-\boxed{S^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)^2} 
+\boxed{S^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)^2}
 $$
+
 The sample proportion is:
 
 $$
-\boxed{\hat p=\frac{\text{Number of successes}}{n}} 
+\boxed{\hat p=\frac{\text{Number of successes}}{n}}
 $$
+
 Notice the $n-1$ in the sample variance formula. This is Bessel's correction, which makes the sample variance an unbiased estimator of population variance under IID sampling with finite variance.
 
 ## **2.4 Principles of a Good Point Estimator**
@@ -536,15 +557,17 @@ It does not systematically overestimate or underestimate the actual weight.
 An estimator $\hat\theta$ is unbiased for parameter $\theta$ if:
 
 $$
-\boxed{E(\hat\theta)=\theta} 
+\boxed{E(\hat\theta)=\theta}
 $$
+
 In other words, the expected value of the estimator equals the true population parameter.
 
 Bias is defined as:
 
 $$
-\boxed{Bias(\hat\theta)=E(\hat\theta)-\theta} 
+\boxed{Bias(\hat\theta)=E(\hat\theta)-\theta}
 $$
+
 Therefore:
 
 - If bias = 0, estimator is unbiased.
@@ -556,38 +579,45 @@ Therefore:
 Suppose:
 
 $$
-X_1,X_2,\ldots,X_n 
+X_1,X_2,\ldots,X_n
 $$
+
 are IID random variables with population mean $\mu$.
 
 We know:
 
 $$
-\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i 
+\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i
 $$
+
 Taking expectation:
 
 $$
-E(\bar X)=E\left(\frac{1}{n}\sum_{i=1}^{n}X_i\right) 
+E(\bar X)=E\left(\frac{1}{n}\sum_{i=1}^{n}X_i\right)
 $$
+
 Using linearity:
 
 $$
-=\frac{1}{n}\sum_{i=1}^{n}E(X_i) 
+=\frac{1}{n}\sum_{i=1}^{n}E(X_i)
 $$
+
 Since each observation has expected value $\mu$:
 
 $$
-=\frac{1}{n}\sum_{i=1}^{n}\mu 
+=\frac{1}{n}\sum_{i=1}^{n}\mu
 $$
+
 $$
-=\frac{1}{n}\times n\mu 
+=\frac{1}{n}\times n\mu
 $$
+
 Therefore:
 
 $$
-\boxed{E(\bar X)=\mu} 
+\boxed{E(\bar X)=\mu}
 $$
+
 Hence, the sample mean is an unbiased estimator of the population mean.
 
 ### **Example 2: Sample variance**
@@ -595,33 +625,39 @@ Hence, the sample mean is an unbiased estimator of the population mean.
 Consider the estimator:
 
 $$
-\hat\sigma^2_n= \frac{1}{n}\sum_{i=1}^{n}(X_i-\bar X)^2 
+\hat\sigma^2_n= \frac{1}{n}\sum_{i=1}^{n}(X_i-\bar X)^2
 $$
+
 For IID observations with finite variance:
 
 $$
-E(\hat\sigma^2_n)=\frac{n-1}{n}\sigma^2 
+E(\hat\sigma^2_n)=\frac{n-1}{n}\sigma^2
 $$
+
 Therefore, it is biased downward.
 
 Its bias is:
 
 $$
-Bias(\hat\sigma^2_n) = \frac{n-1}{n}\sigma^2-\sigma^2 
+Bias(\hat\sigma^2_n) = \frac{n-1}{n}\sigma^2-\sigma^2
 $$
+
 $$
-\boxed{Bias(\hat\sigma^2_n)=-\frac{\sigma^2}{n}} 
+\boxed{Bias(\hat\sigma^2_n)=-\frac{\sigma^2}{n}}
 $$
+
 To remove this bias, we use:
 
 $$
-\boxed{S^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)^2} 
+\boxed{S^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)^2}
 $$
+
 Then:
 
 $$
-\boxed{E(S^2)=\sigma^2} 
+\boxed{E(S^2)=\sigma^2}
 $$
+
 ### **Important examination point**
 
 An unbiased estimator is not necessarily the best estimator.
@@ -655,18 +691,21 @@ This property is called **Consistency**.
 An estimator $\hat\theta_n$ is consistent for $\theta$ if:
 
 $$
-\boxed{ \hat\theta_n\xrightarrow{P}\theta } 
+\boxed{ \hat\theta_n\xrightarrow{P}\theta }
 $$
+
 This means that for every $\epsilon>0$:
 
 $$
-\boxed{ \lim_{n\to\infty} P(|\hat\theta_n-\theta|>\epsilon)=0 } 
+\boxed{ \lim_{n\to\infty} P(|\hat\theta_n-\theta|>\epsilon)=0 }
 $$
+
 Alternatively:
 
 $$
-\lim_{n\to\infty} P(|\hat\theta_n-\theta|<\epsilon)=1 
+\lim_{n\to\infty} P(|\hat\theta_n-\theta|<\epsilon)=1
 $$
+
 The important concept is convergence in probability.
 
 ### **Example: Sample mean is consistent**
@@ -674,33 +713,39 @@ The important concept is convergence in probability.
 We know:
 
 $$
-E(\bar X)=\mu 
+E(\bar X)=\mu
 $$
+
 and:
 
 $$
-Var(\bar X)=\frac{\sigma^2}{n} 
+Var(\bar X)=\frac{\sigma^2}{n}
 $$
+
 Using Chebyshev's inequality:
 
 $$
-P(|\bar X-\mu|\geq\epsilon) \leq \frac{Var(\bar X)}{\epsilon^2} 
+P(|\bar X-\mu|\geq\epsilon) \leq \frac{Var(\bar X)}{\epsilon^2}
 $$
+
 Substitute variance:
 
 $$
-\leq\frac{\sigma^2}{n\epsilon^2} 
+\leq\frac{\sigma^2}{n\epsilon^2}
 $$
+
 Now take the limit:
 
 $$
-\lim_{n\to\infty} \frac{\sigma^2}{n\epsilon^2}=0 
+\lim_{n\to\infty} \frac{\sigma^2}{n\epsilon^2}=0
 $$
+
 Therefore:
 
 $$
-\boxed{\bar X\xrightarrow{P}\mu} 
+\boxed{\bar X\xrightarrow{P}\mu}
 $$
+
 Hence, the sample mean is a consistent estimator of the population mean when the IID observations have finite variance.
 
 ### **Unbiasedness vs Consistency**
@@ -717,18 +762,21 @@ Hence, the sample mean is a consistent estimator of the population mean when the
 For example:
 
 $$
-\hat\theta_n=\frac{1}{n+1}\sum_{i=1}^{n}X_i 
+\hat\theta_n=\frac{1}{n+1}\sum_{i=1}^{n}X_i
 $$
+
 If $X_i$ are IID with mean $\theta$ and finite variance:
 
 $$
-E(\hat\theta_n)=\frac{n}{n+1}\theta 
+E(\hat\theta_n)=\frac{n}{n+1}\theta
 $$
+
 It is biased for finite $n$, but:
 
 $$
-\frac{n}{n+1}\bar X\xrightarrow{P}\theta 
+\frac{n}{n+1}\bar X\xrightarrow{P}\theta
 $$
+
 Therefore, it is consistent.
 
 ## **3.3 Sufficiency**
@@ -738,15 +786,17 @@ Therefore, it is consistent.
 Imagine you have 100 examination marks:
 
 $$
-10,20,30,40,50,\ldots 
+10,20,30,40,50,\ldots
 $$
+
 You want to estimate the average marks.
 
 Instead of remembering all 100 marks, suppose you calculate their total:
 
 $$
-T=\sum_{i=1}^{100}X_i 
+T=\sum_{i=1}^{100}X_i
 $$
+
 For estimating the population mean, this total contains all the information needed from the observations about that parameter.
 
 This idea leads to the concept of a **Sufficient Statistic**.
@@ -756,22 +806,25 @@ This idea leads to the concept of a **Sufficient Statistic**.
 Let:
 
 $$
-X=(X_1,X_2,\ldots,X_n) 
+X=(X_1,X_2,\ldots,X_n)
 $$
+
 be a random sample from a family of distributions indexed by parameter $\theta$.
 
 A statistic:
 
 $$
-T=T(X) 
+T=T(X)
 $$
+
 is sufficient for $\theta$ if the conditional distribution of the sample $X$, given $T=t$, does not depend on $\theta$.
 
 Mathematically:
 
 $$
-\boxed{f(X\mid T=t;\theta)\text{ is independent of }\theta} 
+\boxed{f(X\mid T=t;\theta)\text{ is independent of }\theta}
 $$
+
 In simple words:
 
 > Once we know the sufficient statistic, the remaining details of the sample provide no additional information about the unknown parameter.
@@ -787,8 +840,9 @@ Your IIT Module 3 slides introduce this theorem and demonstrate its application 
 A statistic $T(X)$ is sufficient for $\theta$ if the joint probability distribution can be expressed as:
 
 $$
-\boxed{ f(x_1,\ldots,x_n;\theta) = g(T(x),\theta)h(x_1,\ldots,x_n) } 
+\boxed{ f(x_1,\ldots,x_n;\theta) = g(T(x),\theta)h(x_1,\ldots,x_n) }
 $$
+
 Where:
 
 - $g$ depends on the observations only through $T(X)$ and on $\theta$.
@@ -799,18 +853,21 @@ Where:
 Suppose:
 
 $$
-X_1,X_2,\ldots,X_n\overset{iid}{\sim}Bernoulli(\theta) 
+X_1,X_2,\ldots,X_n\overset{iid}{\sim}Bernoulli(\theta)
 $$
+
 The PMF is:
 
 $$
-f(x;\theta)=\theta^x(1-\theta)^{1-x} 
+f(x;\theta)=\theta^x(1-\theta)^{1-x}
 $$
+
 We want to show that:
 
 $$
-T(X)=\sum_{i=1}^{n}X_i 
+T(X)=\sum_{i=1}^{n}X_i
 $$
+
 is sufficient for $\theta$.
 
 **Step 1: Write the joint PMF.**
@@ -818,42 +875,49 @@ is sufficient for $\theta$.
 Because observations are independent:
 
 $$
-f(x_1,\ldots,x_n;\theta) = \prod_{i=1}^{n}\theta^{x_i}(1-\theta)^{1-x_i} 
+f(x_1,\ldots,x_n;\theta) = \prod_{i=1}^{n}\theta^{x_i}(1-\theta)^{1-x_i}
 $$
+
 **Step 2: Combine the powers.**
 
 $$
-=\theta^{\sum x_i}(1-\theta)^{\sum(1-x_i)} 
+=\theta^{\sum x_i}(1-\theta)^{\sum(1-x_i)}
 $$
+
 Since:
 
 $$
-\sum(1-x_i)=n-\sum x_i 
+\sum(1-x_i)=n-\sum x_i
 $$
+
 We get:
 
 $$
-=\theta^{\sum x_i}(1-\theta)^{n-\sum x_i} 
+=\theta^{\sum x_i}(1-\theta)^{n-\sum x_i}
 $$
+
 **Step 3: Identify the statistic.**
 
 Let:
 
 $$
-T(X)=\sum_{i=1}^{n}X_i 
+T(X)=\sum_{i=1}^{n}X_i
 $$
+
 Therefore:
 
 $$
-f(x_1,\ldots,x_n;\theta) = \underbrace{\theta^{T(X)}(1-\theta)^{n-T(X)}}_{g(T,\theta)} \times \underbrace{1}_{h(x)} 
+f(x_1,\ldots,x_n;\theta) = \underbrace{\theta^{T(X)}(1-\theta)^{n-T(X)}}_{g(T,\theta)} \times \underbrace{1}_{h(x)}
 $$
+
 This satisfies the factorization theorem.
 
 Hence:
 
 $$
-\boxed{T(X)=\sum_{i=1}^{n}X_i} 
+\boxed{T(X)=\sum_{i=1}^{n}X_i}
 $$
+
 is sufficient for $\theta$.
 
 **Important examination result**
@@ -861,8 +925,9 @@ is sufficient for $\theta$.
 If $X_i$ are IID Bernoulli($\theta$), then:
 
 $$
-\boxed{\sum X_i\sim Binomial(n,\theta)} 
+\boxed{\sum X_i\sim Binomial(n,\theta)}
 $$
+
 Both the sum and sample mean are sufficient statistics for $\theta$, since they are one-to-one transformations of each other.
 
 ### **Another IIT example: Poisson distribution**
@@ -872,45 +937,50 @@ Your Module 3 slides also demonstrate sufficiency for the Poisson distribution.
 If:
 
 $$
-X_i\sim Poisson(\lambda) 
+X_i\sim Poisson(\lambda)
 $$
+
 then:
 
 $$
-f(x_i;\lambda)=\frac{e^{-\lambda}\lambda^{x_i}}{x_i!} 
+f(x_i;\lambda)=\frac{e^{-\lambda}\lambda^{x_i}}{x_i!}
 $$
+
 The joint PMF is:
 
 $$
-f(x_1,\ldots,x_n;\lambda) = \prod_{i=1}^{n} \frac{e^{-\lambda}\lambda^{x_i}}{x_i!} 
+f(x_1,\ldots,x_n;\lambda) = \prod_{i=1}^{n} \frac{e^{-\lambda}\lambda^{x_i}}{x_i!}
 $$
+
 Rearranging:
 
 $$
-= \frac{1}{\prod x_i!} e^{-n\lambda} \lambda^{\sum x_i} 
+= \frac{1}{\prod x_i!} e^{-n\lambda} \lambda^{\sum x_i}
 $$
+
 We can write:
 
 $$
-=g(T,\lambda)h(x) 
+=g(T,\lambda)h(x)
 $$
+
 where:
 
 $$
-T=\sum_{i=1}^{n}X_i 
+T=\sum_{i=1}^{n}X_i
 $$
+
 Therefore:
 
 $$
-\boxed{\sum_{i=1}^{n}X_i\text{ is sufficient for }\lambda} 
+\boxed{\sum_{i=1}^{n}X_i\text{ is sufficient for }\lambda}
 $$
+
 **Examination technique:** Whenever you encounter a sufficiency problem, try the Neyman–Fisher factorization theorem first.
 
 Your IIT slides also cover the Rao–Blackwell theorem, which explains how sufficient statistics can be used to improve unbiased estimators.
 
 3.pdf
-
-
 
 ## **3.4 Mean Squared Error (MSE)**
 
@@ -928,19 +998,23 @@ Which estimate is better?
 We calculate their errors:
 
 $$
-Error_A=49-50=-1 
+Error_A=49-50=-1
 $$
+
 $$
-Error_B=60-50=10 
+Error_B=60-50=10
 $$
+
 To compare errors without negative signs cancelling positive signs, we square them.
 
 $$
-Error_A^2=1 
+Error_A^2=1
 $$
+
 $$
-Error_B^2=100 
+Error_B^2=100
 $$
+
 This is the basic idea behind Mean Squared Error.
 
 ### **Mathematical definition**
@@ -948,87 +1022,101 @@ This is the basic idea behind Mean Squared Error.
 MSE is the expected squared difference between an estimator and the true parameter.
 
 $$
-\boxed{ MSE(\hat\theta)=E[(\hat\theta-\theta)^2] } 
+\boxed{ MSE(\hat\theta)=E[(\hat\theta-\theta)^2] }
 $$
+
 Your IIT Module 7 (Methods of Evaluating Estimators) introduces MSE as a criterion for comparing estimators.
 
 3.pdf
-
-
 
 ### **Important theorem: Bias-Variance Decomposition**
 
 One of the most important formulas in this course is:
 
 $$
-\boxed{ MSE(\hat\theta) = Var(\hat\theta)+Bias(\hat\theta)^2 } 
+\boxed{ MSE(\hat\theta) = Var(\hat\theta)+Bias(\hat\theta)^2 }
 $$
+
 Let's derive it.
 
 Starting with:
 
 $$
-MSE(\hat\theta)=E[(\hat\theta-\theta)^2] 
+MSE(\hat\theta)=E[(\hat\theta-\theta)^2]
 $$
+
 Add and subtract $E(\hat\theta)$:
 
 $$
-=E[(\hat\theta-E(\hat\theta)+E(\hat\theta)-\theta)^2] 
+=E[(\hat\theta-E(\hat\theta)+E(\hat\theta)-\theta)^2]
 $$
+
 Expanding:
 
 $$
-=E[(\hat\theta-E(\hat\theta))^2] 
+=E[(\hat\theta-E(\hat\theta))^2]
 $$
+
 $$
-+2(E(\hat\theta)-\theta) E[\hat\theta-E(\hat\theta)] 
++2(E(\hat\theta)-\theta) E[\hat\theta-E(\hat\theta)]
 $$
+
 $$
-+(E(\hat\theta)-\theta)^2 
++(E(\hat\theta)-\theta)^2
 $$
+
 We know:
 
 $$
-E[\hat\theta-E(\hat\theta)]=0 
+E[\hat\theta-E(\hat\theta)]=0
 $$
+
 Therefore, the middle term becomes zero.
 
 Hence:
 
 $$
-MSE(\hat\theta) = E[(\hat\theta-E(\hat\theta))^2] + (E(\hat\theta)-\theta)^2 
+MSE(\hat\theta) = E[(\hat\theta-E(\hat\theta))^2] + (E(\hat\theta)-\theta)^2
 $$
+
 Thus:
 
 $$
-\boxed{ MSE(\hat\theta)=Var(\hat\theta)+Bias(\hat\theta)^2 } 
+\boxed{ MSE(\hat\theta)=Var(\hat\theta)+Bias(\hat\theta)^2 }
 $$
+
 ### **Numerical Example**
 
 Suppose:
 
 $$
-E(\hat\theta)=12 
+E(\hat\theta)=12
 $$
+
 $$
-\theta=10 
+\theta=10
 $$
+
 $$
-Var(\hat\theta)=4 
+Var(\hat\theta)=4
 $$
+
 First, calculate bias:
 
 $$
-Bias(\hat\theta)=12-10=2 
+Bias(\hat\theta)=12-10=2
 $$
+
 Now:
 
 $$
-MSE=4+(2)^2 
+MSE=4+(2)^2
 $$
+
 $$
-\boxed{MSE=8} 
+\boxed{MSE=8}
 $$
+
 ### **Comparing two estimators**
 
 Suppose the true parameter is 10.
@@ -1153,9 +1241,6 @@ We have established the foundations. The remaining syllabus requires substantial
 
 The external reference I will use alongside your IIT slides is *Statistical Inference* by García-Portugués and Molina (2026), which provides a structured treatment of estimation, Fisher information, CRLB, confidence intervals, bootstrap and hypothesis testing. Penn State's STAT 415 open course is another useful source for worked mathematical examples.
 
-
 Statistical Inference+2
-
-
 
 **My recommendation:** Do not rush through DA-206. The most important skill is learning to identify which statistical method applies to a given probability distribution and then deriving the answer correctly.
