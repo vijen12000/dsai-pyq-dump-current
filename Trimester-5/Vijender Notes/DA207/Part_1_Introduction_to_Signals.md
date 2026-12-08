@@ -122,24 +122,28 @@ Suppose we measure the temperature of a room.
 
 We can represent this using a mathematical function:
 
-\\[ x(t)=\text{Temperature at time }t \\]
+$$
+x(t)=\text{Temperature at time }t
+$$
 
 Here:
 
-- \\(x\\) = signal name.
-- \\(t\\) = independent variable (time).
-- \\(x(t)\\) = signal value at time \\(t\\).
+- $x$ = signal name.
+- $t$ = independent variable (time).
+- $x(t)$ = signal value at time $t$.
 
 For example:
 
-\\[ x(10)=25 \\]
+$$
+x(10)=25
+$$
 
 This means the temperature at 10 AM is 25°C, assuming our time variable is measured in hours from 9 AM.
 
 **Important notation:**
 
-- \\(x(t)\\): continuous-time signal.
-- \\(x[n]\\): discrete-time signal.
+- $x(t)$: continuous-time signal.
+- $x[n]$: discrete-time signal.
 
 We will study the difference shortly.
 
@@ -181,16 +185,20 @@ There is no restriction that time must be a whole number.
 
 A continuous-time signal is represented by:
 
-\\[ \boxed{x(t)} \\]
+$$
+\boxed{x(t)}
+$$
 
 Where:
 
-- \\(x\\) represents the signal.
-- \\(t\\) represents continuous time.
+- $x$ represents the signal.
+- $t$ represents continuous time.
 
 Mathematically:
 
-\\[ t\in\mathbb{R} \\]
+$$
+t\in\mathbb{R}
+$$
 
 This means time can take any real value within the signal's domain.
 
@@ -211,7 +219,9 @@ Now imagine checking your room temperature only once every hour.
 
 You collect:
 
-\\[ 24,\ 25,\ 27,\ 29,\ 30 \\]
+$$
+24,\ 25,\ 27,\ 29,\ 30
+$$
 
 You do not have measurements for every possible instant. You only have values at specific time indices.
 
@@ -219,18 +229,22 @@ This is a discrete-time signal.
 
 It is represented by:
 
-\\[ \boxed{x[n]} \\]
+$$
+\boxed{x[n]}
+$$
 
 Where:
 
-- \\(x\\) represents the signal.
-- \\(n\\) represents the discrete-time index.
+- $x$ represents the signal.
+- $n$ represents the discrete-time index.
 
 Mathematically:
 
-\\[ n\in\mathbb{Z} \\]
+$$
+n\in\mathbb{Z}
+$$
 
-The index \\(n\\) is an integer.
+The index $n$ is an integer.
 
 ![Discrete time signals in Discrete Mathematics - Tpoint Tech](https://images.openai.com/static-rsc-4/ifRnb7TYOQLbHC3j3f7VpVxP5HqGJlsK5PdqtdV_HtHj7xXH26GmxdxvbnTrCAWu_u9EJxNZN5zdGRijJe_wbD8DixJ8lwhvNR9UQtYwKua5UhffvzW8dslbzuuZR-qmZkSeNO1y2AechY4g4eofqqEWQW0ZQ5Vm2kP1f7ySt-c?purpose=inline)
 
@@ -247,7 +261,7 @@ Examples:
 
 | Property             | Continuous-time           | Discrete-time         |
 | -------------------- | ------------------------- | --------------------- |
-| Notation             | \\(x(t)\\)                | \\(x[n]\\)            |
+| Notation             | $x(t)$                | $x[n]$            |
 | Independent variable | Real number               | Integer               |
 | Time points          | Continuous                | Discrete              |
 | Representation       | Continuous curve          | Sequence of values    |
@@ -272,7 +286,9 @@ Imagine a thermometer.
 
 It might show:
 
-\\[ 25.1^\circ C,\quad 25.15^\circ C,\quad 25.153^\circ C \\]
+$$
+25.1^\circ C,\quad 25.15^\circ C,\quad 25.153^\circ C
+$$
 
 The amplitude can take values from a continuous range.
 
@@ -284,13 +300,17 @@ The signal amplitude can take any value within a permitted range.
 
 For example:
 
-\\[ x(t)=25.5 \\]
+$$
+x(t)=25.5
+$$
 
 Or:
 
-\\[ x[n]=25.53 \\]
+$$
+x[n]=25.53
+$$
 
-Notice that even \\(x[n]\\) can be continuous-valued!
+Notice that even $x[n]$ can be continuous-valued!
 
 **B. Discrete-Valued Signal**
 
@@ -305,7 +325,9 @@ It cannot produce 0.37 or 0.82 as its output.
 
 Mathematically:
 
-\\[ x[n]\in\\{0,1\\} \\]
+$$
+x[n]\in\{0,1\}
+$$
 
 This is a discrete-valued signal.
 
@@ -414,29 +436,39 @@ Signals work similarly. We can calculate their energy and average power mathemat
 
 ### **3.1 What is instantaneous power?**
 
-Suppose a voltage signal \\(x(t)\\) is connected across a resistor of resistance \\(R\\).
+Suppose a voltage signal $x(t)$ is connected across a resistor of resistance $R$.
 
 From basic electrical engineering:
 
-\\[ P(t)=\frac{V^2(t)}{R} \\]
+$$
+P(t)=\frac{V^2(t)}{R}
+$$
 
 If we assume:
 
-\\[ R=1\ \Omega \\]
+$$
+R=1\ \Omega
+$$
 
 Then:
 
-\\[ \boxed{P(t)=|x(t)|^2} \\]
+$$
+\boxed{P(t)=|x(t)|^2}
+$$
 
 For real-valued signals, this is simply:
 
-\\[ P(t)=x^2(t) \\]
+$$
+P(t)=x^2(t)
+$$
 
 For complex-valued signals, we use the magnitude squared:
 
-\\[ |x(t)|^2=x(t)x^\*(t) \\]
+$$
+|x(t)|^2=x(t)x^\*(t)
+$$
 
-Here \\(x^\*(t)\\) represents the complex conjugate.
+Here $x^\*(t)$ represents the complex conjugate.
 
 **Remember:** Squaring the signal gives us instantaneous power when the signal represents voltage across a unit resistor.
 
@@ -444,9 +476,11 @@ Here \\(x^\*(t)\\) represents the complex conjugate.
 
 Energy means the total power consumed over time.
 
-If a signal exists between \\(t_1\\) and \\(t_2\\), its energy is:
+If a signal exists between $t_1$ and $t_2$, its energy is:
 
-\\[ \boxed{ E=\int\_{t_1}^{t_2}|x(t)|^2dt } \\]
+$$
+\boxed{ E=\int_{t_1}^{t_2}|x(t)|^2dt }
+$$
 
 Let's solve an example.
 
@@ -454,29 +488,43 @@ Let's solve an example.
 
 Given:
 
-\\[ x(t)=2,\quad 0\leq t\leq 3 \\]
+$$
+x(t)=2,\quad 0\leq t\leq 3
+$$
 
 Calculate its energy.
 
 **Step 1: Write the formula**
 
-\\[ E=\int_0^3 |x(t)|^2dt \\]
+$$
+E=\int_0^3 |x(t)|^2dt
+$$
 
 **Step 2: Substitute the signal**
 
-\\[ E=\int_0^3 2^2dt \\]
+$$
+E=\int_0^3 2^2dt
+$$
 
-\\[ E=\int_0^3 4dt \\]
+$$
+E=\int_0^3 4dt
+$$
 
 **Step 3: Integrate**
 
-\\[ E=4[t]\_0^3 \\]
+$$
+E=4[t]_0^3
+$$
 
-\\[ E=4(3-0) \\]
+$$
+E=4(3-0)
+$$
 
 Answer
 
-\\[ \boxed{E=12} \\]
+$$
+\boxed{E=12}
+$$
 
 The signal contains 12 units of energy under the unit-resistance convention.
 
@@ -486,21 +534,31 @@ Average power tells us how much power a signal consumes on average over an inter
 
 For a continuous-time signal:
 
-\\[ P=\frac{1}{t_2-t_1} \int\_{t_1}^{t_2}|x(t)|^2dt \\]
+$$
+P=\frac{1}{t_2-t_1} \int_{t_1}^{t_2}|x(t)|^2dt
+$$
 
 Let's use the previous example.
 
-\\[ x(t)=2,\quad 0\leq t\leq 3 \\]
+$$
+x(t)=2,\quad 0\leq t\leq 3
+$$
 
 We already calculated:
 
-\\[ E=12 \\]
+$$
+E=12
+$$
 
 Therefore:
 
-\\[ P=\frac{E}{3-0} \\]
+$$
+P=\frac{E}{3-0}
+$$
 
-\\[ \boxed{P=4} \\]
+$$
+\boxed{P=4}
+$$
 
 ### **3.4 Energy and power over infinite time**
 
@@ -508,17 +566,25 @@ In DA207, we are often interested in signals that exist for all time.
 
 For continuous-time signals, total energy is:
 
-\\[ \boxed{ E=\int\_{-\infty}^{\infty}|x(t)|^2dt } \\]
+$$
+\boxed{ E=\int_{-\infty}^{\infty}|x(t)|^2dt }
+$$
 
 Average power is:
 
-\\[ \boxed{ P=\lim\_{T\rightarrow\infty} \frac{1}{2T} \int\_{-T}^{T}|x(t)|^2dt } \\]
+$$
+\boxed{ P=\lim_{T\rightarrow\infty} \frac{1}{2T} \int_{-T}^{T}|x(t)|^2dt }
+$$
 
 For discrete-time signals:
 
-\\[ \boxed{ E=\sum\_{n=-\infty}^{\infty}|x[n]|^2 } \\]
+$$
+\boxed{ E=\sum_{n=-\infty}^{\infty}|x[n]|^2 }
+$$
 
-\\[ \boxed{ P=\lim\_{N\rightarrow\infty} \frac{1}{2N+1} \sum\_{n=-N}^{N}|x[n]|^2 } \\]
+$$
+\boxed{ P=\lim_{N\rightarrow\infty} \frac{1}{2N+1} \sum_{n=-N}^{N}|x[n]|^2 }
+$$
 
 Notice the difference:
 
@@ -535,11 +601,15 @@ There are two important categories.
 
 A signal is called an energy signal if:
 
-\\[ \boxed{0\<E<\infty} \\]
+$$
+\boxed{0<E<\infty}
+$$
 
 Its average power is:
 
-\\[ \boxed{P=0} \\]
+$$
+\boxed{P=0}
+$$
 
 In simple language, it has a finite amount of total energy spread over time.
 
@@ -549,11 +619,15 @@ Example: A finite-duration pulse.
 
 A signal is called a power signal if:
 
-\\[ \boxed{0\<P<\infty} \\]
+$$
+\boxed{0<P<\infty}
+$$
 
 Its total energy is generally infinite:
 
-\\[ \boxed{E=\infty} \\]
+$$
+\boxed{E=\infty}
+$$
 
 Example: A nonzero periodic sinusoidal signal that continues forever.
 
@@ -574,35 +648,49 @@ A nonzero periodic signal has infinite total energy but finite average power, pr
 
 Given:
 
-\\[ x(t)=A\cos(\omega t) \\]
+$$
+x(t)=A\cos(\omega t)
+$$
 
 Find its average power assuming a unit resistance.
 
 We know:
 
-\\[ P=\frac{1}{T_0}\int_0^{T_0}|x(t)|^2dt \\]
+$$
+P=\frac{1}{T_0}\int_0^{T_0}|x(t)|^2dt
+$$
 
 Substitute:
 
-\\[ P=\frac{A^2}{T_0} \int_0^{T_0}\cos^2(\omega t)dt \\]
+$$
+P=\frac{A^2}{T_0} \int_0^{T_0}\cos^2(\omega t)dt
+$$
 
 Use the trigonometric identity:
 
-\\[ \cos^2(\theta)=\frac{1+\cos(2\theta)}{2} \\]
+$$
+\cos^2(\theta)=\frac{1+\cos(2\theta)}{2}
+$$
 
 Therefore:
 
-\\[ P=\frac{A^2}{2T_0} \int_0^{T_0}[1+\cos(2\omega t)]dt \\]
+$$
+P=\frac{A^2}{2T_0} \int_0^{T_0}[1+\cos(2\omega t)]dt
+$$
 
 Over one complete period, the cosine term integrates to zero.
 
 Thus:
 
-\\[ P=\frac{A^2}{2T_0}\times T_0 \\]
+$$
+P=\frac{A^2}{2T_0}\times T_0
+$$
 
 Important result
 
-\\[ \boxed{P=\frac{A^2}{2}} \\]
+$$
+\boxed{P=\frac{A^2}{2}}
+$$
 
 This is one of the formulas worth remembering for examinations.
 
@@ -628,31 +716,41 @@ A signal is periodic if it repeats itself after a fixed interval of time.
 
 A continuous-time signal is periodic if:
 
-\\[ \boxed{x(t+T)=x(t)} \\]
+$$
+\boxed{x(t+T)=x(t)}
+$$
 
 Where:
 
-- \\(x(t)\\) = original signal.
-- \\(T\\) = period.
-- \\(t\\) = time.
+- $x(t)$ = original signal.
+- $T$ = period.
+- $t$ = time.
 
-The period is the smallest positive value of \\(T\\) satisfying this equation for all \\(t\\).
+The period is the smallest positive value of $T$ satisfying this equation for all $t$.
 
 **Example:**
 
-\\[ x(t)=\sin(2\pi t) \\]
+$$
+x(t)=\sin(2\pi t)
+$$
 
 We know:
 
-\\[ \sin(2\pi(t+1)) =\sin(2\pi t+2\pi) \\]
+$$
+\sin(2\pi(t+1)) =\sin(2\pi t+2\pi)
+$$
 
-Since sine repeats every \\(2\pi\\):
+Since sine repeats every $2\pi$:
 
-\\[ \sin(2\pi t+2\pi)=\sin(2\pi t) \\]
+$$
+\sin(2\pi t+2\pi)=\sin(2\pi t)
+$$
 
 Therefore:
 
-\\[ \boxed{T_0=1\text{ second}} \\]
+$$
+\boxed{T_0=1\text{ second}}
+$$
 
 ### **4.3 Frequency and angular frequency**
 
@@ -662,46 +760,62 @@ These are two important terms.
 
 Frequency tells us how many cycles occur in one second.
 
-\\[ \boxed{f=\frac{1}{T_0}} \\]
+$$
+\boxed{f=\frac{1}{T_0}}
+$$
 
 Unit: Hertz (Hz).
 
-**Angular frequency (**\\(\omega_0\\)**)**
+**Angular frequency (**$\omega_0$**)**
 
 Angular frequency measures how quickly the signal completes its cycles in radians per second.
 
-\\[ \boxed{\omega_0=2\pi f} \\]
+$$
+\boxed{\omega_0=2\pi f}
+$$
 
 Or:
 
-\\[ \boxed{\omega_0=\frac{2\pi}{T_0}} \\]
+$$
+\boxed{\omega_0=\frac{2\pi}{T_0}}
+$$
 
 Let's solve one.
 
 Given:
 
-\\[ T_0=0.5\text{ seconds} \\]
+$$
+T_0=0.5\text{ seconds}
+$$
 
 Frequency:
 
-\\[ f=\frac{1}{0.5}=2\text{ Hz} \\]
+$$
+f=\frac{1}{0.5}=2\text{ Hz}
+$$
 
 Angular frequency:
 
-\\[ \omega_0=2\pi(2) \\]
+$$
+\omega_0=2\pi(2)
+$$
 
-\\[ \boxed{\omega_0=4\pi\text{ rad/s}} \\]
+$$
+\boxed{\omega_0=4\pi\text{ rad/s}}
+$$
 
 ### **4.4 Discrete-time periodic signals**
 
 For discrete-time signals, periodicity is defined as:
 
-\\[ \boxed{x[n+N]=x[n]} \\]
+$$
+\boxed{x[n+N]=x[n]}
+$$
 
 Where:
 
-- \\(N\\) = positive integer period.
-- \\(n\\) = integer time index.
+- $N$ = positive integer period.
+- $n$ = integer time index.
 
 **Important difference:**
 
@@ -711,7 +825,9 @@ For discrete-time signals, the period must be a positive integer.
 
 Consider:
 
-\\[ x[n]=\cos\left(\frac{\pi n}{2}\right) \\]
+$$
+x[n]=\cos\left(\frac{\pi n}{2}\right)
+$$
 
 Calculate some values:
 
@@ -731,21 +847,29 @@ We see the sequence repeats after four samples.
 
 Therefore:
 
-\\[ \boxed{N=4} \\]
+$$
+\boxed{N=4}
+$$
 
 ### **4.5 Important condition for discrete-time sinusoidal periodicity**
 
 Consider:
 
-\\[ x[n]=\cos(\Omega_0n+\phi) \\]
+$$
+x[n]=\cos(\Omega_0n+\phi)
+$$
 
-This signal is periodic if there exist positive integers \\(N\\) and integer \\(k\\) such that:
+This signal is periodic if there exist positive integers $N$ and integer $k$ such that:
 
-\\[ \Omega_0N=2\pi k \\]
+$$
+\Omega_0N=2\pi k
+$$
 
 Rearranging:
 
-\\[ \boxed{\frac{\Omega_0}{2\pi}=\frac{k}{N}} \\]
+$$
+\boxed{\frac{\Omega_0}{2\pi}=\frac{k}{N}}
+$$
 
 In other words, the normalized frequency must be rational.
 
@@ -753,21 +877,31 @@ This is a very important examination concept.
 
 **Example 1:**
 
-\\[ x[n]=\cos\left(\frac{\pi n}{4}\right) \\]
+$$
+x[n]=\cos\left(\frac{\pi n}{4}\right)
+$$
 
-\\[ \frac{\Omega_0}{2\pi} =\frac{\pi/4}{2\pi} =\frac18 \\]
+$$
+\frac{\Omega_0}{2\pi} =\frac{\pi/4}{2\pi} =\frac18
+$$
 
-Since \\(1/8\\) is rational:
+Since $1/8$ is rational:
 
-\\[ \boxed{N=8} \\]
+$$
+\boxed{N=8}
+$$
 
 **Example 2:**
 
-\\[ x[n]=\cos(\sqrt{2}n) \\]
+$$
+x[n]=\cos(\sqrt{2}n)
+$$
 
 Here:
 
-\\[ \frac{\sqrt{2}}{2\pi} \\]
+$$
+\frac{\sqrt{2}}{2\pi}
+$$
 
 is irrational.
 
@@ -813,11 +947,15 @@ A signal is even if its left side is a mirror image of its right side.
 
 Mathematically:
 
-\\[ \boxed{x(-t)=x(t)} \\]
+$$
+\boxed{x(-t)=x(t)}
+$$
 
 For discrete-time signals:
 
-\\[ \boxed{x[-n]=x[n]} \\]
+$$
+\boxed{x[-n]=x[n]}
+$$
 
 ![Symmetry of the Graph of y = cos(t) – GeoGebra](https://images.openai.com/static-rsc-4/JCebP8KH8qgFrg3API5ipFrJnnSR5jzFvDie7B9iqJaPt9cA7oq6Nx5yOFRgwMuurYofhSe5y6aVdGQlOJ7DRWRLHN8NQOY_NOlTqw-HUOVD2hOAf8BZPPb5C-7INoDfC6d00Tje1wuBC_3bN5feG3NSc2yEJ84Ps_3LOS3P_rs?purpose=inline)
 
@@ -825,13 +963,19 @@ For discrete-time signals:
 
 Examples:
 
-\\[ x(t)=\cos(t) \\]
+$$
+x(t)=\cos(t)
+$$
 
-\\[ x(t)=t^2 \\]
+$$
+x(t)=t^2
+$$
 
 Why is cosine even?
 
-\\[ \cos(-t)=\cos(t) \\]
+$$
+\cos(-t)=\cos(t)
+$$
 
 Therefore, cosine is an even function.
 
@@ -841,11 +985,15 @@ An odd signal has symmetry around the origin.
 
 Mathematically:
 
-\\[ \boxed{x(-t)=-x(t)} \\]
+$$
+\boxed{x(-t)=-x(t)}
+$$
 
 For discrete-time signals:
 
-\\[ \boxed{x[-n]=-x[n]} \\]
+$$
+\boxed{x[-n]=-x[n]}
+$$
 
 ![Funzioni goniometriche pari e dispari](https://images.openai.com/static-rsc-4/qWamT9aSvOERhLjwFOZWCQnU9ObvW_xmqRwqNzd-ZX4nnbTDf5eSMNIm6P_5Yn2PzohaVRJAqWtWlf-EZMs8A0EM4dStx5d9JPUwEWlPS7ZOzS0dyRLH598btw5XQ2CcQyxNbydOkCa9y6wuGiIFQ6bq3286DAaqSVb5cGAuap8?purpose=inline)
 
@@ -853,13 +1001,19 @@ For discrete-time signals:
 
 Examples:
 
-\\[ x(t)=\sin(t) \\]
+$$
+x(t)=\sin(t)
+$$
 
-\\[ x(t)=t^3 \\]
+$$
+x(t)=t^3
+$$
 
 Why is sine odd?
 
-\\[ \sin(-t)=-\sin(t) \\]
+$$
+\sin(-t)=-\sin(t)
+$$
 
 Therefore, sine is an odd function.
 
@@ -867,10 +1021,10 @@ Therefore, sine is an odd function.
 
 | Even signal                         | Odd signal        |
 | ----------------------------------- | ----------------- |
-| \\(x(-t)=x(t)\\)                    | \\(x(-t)=-x(t)\\) |
+| $x(-t)=x(t)$                    | $x(-t)=-x(t)$ |
 | Mirror symmetry about vertical axis | Origin symmetry   |
 | Cosine                              | Sine              |
-| \\(t^2\\)                           | \\(t^3\\)         |
+| $t^2$                           | $t^3$         |
 
 ### **5.4 Can every signal be expressed as an even and odd signal?**
 
@@ -885,51 +1039,79 @@ Any signal can be divided into two components:
 
 The even component is:
 
-\\[ \boxed{ x_e(t)=\frac{x(t)+x(-t)}{2} } \\]
+$$
+\boxed{ x_e(t)=\frac{x(t)+x(-t)}{2} }
+$$
 
 The odd component is:
 
-\\[ \boxed{ x_o(t)=\frac{x(t)-x(-t)}{2} } \\]
+$$
+\boxed{ x_o(t)=\frac{x(t)-x(-t)}{2} }
+$$
 
 The original signal is reconstructed by adding them:
 
-\\[ \boxed{x(t)=x_e(t)+x_o(t)} \\]
+$$
+\boxed{x(t)=x_e(t)+x_o(t)}
+$$
 
 **Let's solve an example.**
 
 Given:
 
-\\[ x(t)=t+2 \\]
+$$
+x(t)=t+2
+$$
 
 Find its even and odd components.
 
 **Step 1: Replace t with -t**
 
-\\[ x(-t)=-t+2 \\]
+$$
+x(-t)=-t+2
+$$
 
 **Step 2: Calculate the even component**
 
-\\[ x_e(t)=\frac{x(t)+x(-t)}{2} \\]
+$$
+x_e(t)=\frac{x(t)+x(-t)}{2}
+$$
 
-\\[ =\frac{(t+2)+(-t+2)}{2} \\]
+$$
+=\frac{(t+2)+(-t+2)}{2}
+$$
 
-\\[ =\frac{4}{2} \\]
+$$
+=\frac{4}{2}
+$$
 
-\\[ \boxed{x_e(t)=2} \\]
+$$
+\boxed{x_e(t)=2}
+$$
 
 **Step 3: Calculate the odd component**
 
-\\[ x_o(t)=\frac{x(t)-x(-t)}{2} \\]
+$$
+x_o(t)=\frac{x(t)-x(-t)}{2}
+$$
 
-\\[ =\frac{(t+2)-(-t+2)}{2} \\]
+$$
+=\frac{(t+2)-(-t+2)}{2}
+$$
 
-\\[ =\frac{2t}{2} \\]
+$$
+=\frac{2t}{2}
+$$
 
-\\[ \boxed{x_o(t)=t} \\]
+$$
+\boxed{x_o(t)=t}
+$$
 
 **Verification:**
 
-\\[ x_e(t)+x_o(t)=2+t \\]
+$$
+x_e(t)+x_o(t)=2+t
+$$
 
 Which is our original signal.
 
@@ -949,9 +1131,13 @@ A deterministic signal is a signal whose values can be completely described or p
 
 Examples:
 
-\\[ x(t)=5\sin(2\pi t) \\]
+$$
+x(t)=5\sin(2\pi t)
+$$
 
-\\[ x[n]=2^n \\]
+$$
+x[n]=2^n
+$$
 
 If we know the mathematical expression, we can calculate its value at any permitted time.
 
@@ -1002,21 +1188,29 @@ There are two possibilities.
 
 **A. Time delay (right shift)**
 
-\\[ \boxed{y(t)=x(t-t_0)} \\]
+$$
+\boxed{y(t)=x(t-t_0)}
+$$
 
-If \\(t_0\\) is positive, the signal moves to the right.
+If $t_0$ is positive, the signal moves to the right.
 
 Example:
 
-\\[ x(t)=\sin(t) \\]
+$$
+x(t)=\sin(t)
+$$
 
 After a delay of 2 seconds:
 
-\\[ y(t)=\sin(t-2) \\]
+$$
+y(t)=\sin(t-2)
+$$
 
 **B. Time advance (left shift)**
 
-\\[ \boxed{y(t)=x(t+t_0)} \\]
+$$
+\boxed{y(t)=x(t+t_0)}
+$$
 
 The signal moves to the left.
 
@@ -1028,12 +1222,14 @@ The signal moves to the left.
 
 | Expression   | Movement   |
 | ------------ | ---------- |
-| \\(x(t-2)\\) | Right by 2 |
-| \\(x(t+2)\\) | Left by 2  |
+| $x(t-2)$ | Right by 2 |
+| $x(t+2)$ | Left by 2  |
 
 The same principle applies to discrete-time signals:
 
-\\[ x[n-2]\quad\text{and}\quad x[n+2] \\]
+$$
+x[n-2]\quad\text{and}\quad x[n+2]
+$$
 
 ### **7.2 Time scaling**
 
@@ -1041,21 +1237,27 @@ Time scaling means making a signal faster or slower.
 
 The general expression is:
 
-\\[ \boxed{y(t)=x(at)} \\]
+$$
+\boxed{y(t)=x(at)}
+$$
 
-Where \\(a\\) is a scaling factor.
+Where $a$ is a scaling factor.
 
 **Case 1: Compression**
 
 If:
 
-\\[ a>1 \\]
+$$
+a>1
+$$
 
 The signal becomes faster or compressed along the time axis.
 
 Example:
 
-\\[ y(t)=x(2t) \\]
+$$
+y(t)=x(2t)
+$$
 
 The signal completes its variations twice as fast.
 
@@ -1063,13 +1265,17 @@ The signal completes its variations twice as fast.
 
 If:
 
-\\[ 0\<a<1 \\]
+$$
+0<a<1
+$$
 
 The signal becomes slower or expanded.
 
 Example:
 
-\\[ y(t)=x(0.5t) \\]
+$$
+y(t)=x(0.5t)
+$$
 
 The signal takes twice as long to complete the same variations.
 
@@ -1083,7 +1289,9 @@ Time reversal means flipping the signal around the vertical axis.
 
 Mathematically:
 
-\\[ \boxed{y(t)=x(-t)} \\]
+$$
+\boxed{y(t)=x(-t)}
+$$
 
 Imagine playing a recording backwards.
 
@@ -1095,25 +1303,33 @@ That is the basic idea.
 
 For discrete-time signals:
 
-\\[ y[n]=x[-n] \\]
+$$
+y[n]=x[-n]
+$$
 
 ### **7.4 Amplitude scaling**
 
 Amplitude scaling changes the height of a signal.
 
-\\[ \boxed{y(t)=Ax(t)} \\]
+$$
+\boxed{y(t)=Ax(t)}
+$$
 
-Where \\(A\\) is a constant.
+Where $A$ is a constant.
 
-- If \\(A>1\\), amplitude increases.
-- If \\(0\<A<1\\), amplitude decreases.
-- If \\(A<0\\), amplitude is also inverted vertically.
+- If $A>1$, amplitude increases.
+- If $0<A<1$, amplitude decreases.
+- If $A<0$, amplitude is also inverted vertically.
 
 Example:
 
-\\[ x(t)=\sin(t) \\]
+$$
+x(t)=\sin(t)
+$$
 
-\\[ y(t)=3\sin(t) \\]
+$$
+y(t)=3\sin(t)
+$$
 
 The new signal has three times the amplitude.
 
@@ -1121,12 +1337,12 @@ The new signal has three times the amplitude.
 
 | Operation         | Mathematical expression | Effect             |
 | ----------------- | ----------------------- | ------------------ |
-| Delay             | \\(x(t-t_0)\\)          | Moves right        |
-| Advance           | \\(x(t+t_0)\\)          | Moves left         |
-| Compression       | \\(x(at), a>1\\)        | Faster             |
-| Expansion         | \\(x(at), 0\<a<1\\)     | Slower             |
-| Reversal          | \\(x(-t)\\)             | Flips horizontally |
-| Amplitude scaling | \\(Ax(t)\\)             | Changes height     |
+| Delay             | $x(t-t_0)$          | Moves right        |
+| Advance           | $x(t+t_0)$          | Moves left         |
+| Compression       | $x(at), a>1$        | Faster             |
+| Expansion         | $x(at), 0<a<1$     | Slower             |
+| Reversal          | $x(-t)$             | Flips horizontally |
+| Amplitude scaling | $Ax(t)$             | Changes height     |
 
 **Important:** When multiple operations are combined, their order matters. We will practise such problems separately.
 
@@ -1142,13 +1358,21 @@ Let's understand an exponential function first.
 
 You have probably seen:
 
-\\[ 2^1=2 \\]
+$$
+2^1=2
+$$
 
-\\[ 2^2=4 \\]
+$$
+2^2=4
+$$
 
-\\[ 2^3=8 \\]
+$$
+2^3=8
+$$
 
-\\[ 2^4=16 \\]
+$$
+2^4=16
+$$
 
 Notice that the values keep increasing.
 
@@ -1156,14 +1380,16 @@ This is exponential growth.
 
 A general continuous-time exponential signal is:
 
-\\[ \boxed{x(t)=Ce^{\alpha t}} \\]
+$$
+\boxed{x(t)=Ce^{\alpha t}}
+$$
 
 Where:
 
-- \\(C\\) = amplitude constant.
-- \\(e\\) = Euler's number (approximately 2.71828).
-- \\(\alpha\\) = exponential rate.
-- \\(t\\) = time.
+- $C$ = amplitude constant.
+- $e$ = Euler's number (approximately 2.71828).
+- $\alpha$ = exponential rate.
+- $t$ = time.
 
 **Three important cases:**
 
@@ -1171,31 +1397,37 @@ Where:
 
 **Growth**
 
-\\(\alpha>0\\)
+$\alpha>0$
 
 ![第四回-01 1階定数係数線形微分方程式](https://images.openai.com/static-rsc-4/BbLpQPm2ZAY3knKxm3-1SQBjgvrdNWQHKyM4H6pv4wSi9C9CnwrmDSqntux65xF_vQedXKGBr0NlkwgN4ETg-U_fsFJiohnyLmYD-cdut7XDQvTN_99kImiVCeqHpJLU19JxxRYSxjdnunlgKk9JrfMOdoju7YrHaPHVdOAZqaw?purpose=inline)
 
 **Decay**
 
-\\(\alpha<0\\)
+$\alpha<0$
 
 ![Constant Function - Definition, Graph, Characteristics, Examples](https://images.openai.com/static-rsc-4/0N5v6wPGiREyUWCWQhCE9G74HMmeUDCoh0UZtq8qUnzWoRlp5lFlv-As9UbxR6ukTFi8VF4vKR98i8QOv94TiXpoBG7mioz-_jUcQPZqyqkxxK0SL5PDHe_11cVnpvdWz3d6nKSZ6j-i0oNHMfiK7jFVV8kXeR6DRD8aRYvLBSQ?purpose=inline)
 
 **Constant**
 
-\\(\alpha=0\\)
+$\alpha=0$
 
 Example of exponential decay:
 
-\\[ x(t)=e^{-2t} \\]
+$$
+x(t)=e^{-2t}
+$$
 
-At \\(t=0\\):
+At $t=0$:
 
-\\[ x(0)=1 \\]
+$$
+x(0)=1
+$$
 
-At \\(t=1\\):
+At $t=1$:
 
-\\[ x(1)=e^{-2}\approx0.1353 \\]
+$$
+x(1)=e^{-2}\approx0.1353
+$$
 
 The signal decreases over time.
 
@@ -1207,16 +1439,18 @@ They are extremely important in Signals and Systems.
 
 A general sinusoidal signal is:
 
-\\[ \boxed{x(t)=A\cos(\omega_0t+\phi)} \\]
+$$
+\boxed{x(t)=A\cos(\omega_0t+\phi)}
+$$
 
 Let's understand each component.
 
 | Symbol         | Meaning           |
 | -------------- | ----------------- |
-| \\(A\\)        | Amplitude         |
-| \\(\omega_0\\) | Angular frequency |
-| \\(t\\)        | Time              |
-| \\(\phi\\)     | Phase angle       |
+| $A$        | Amplitude         |
+| $\omega_0$ | Angular frequency |
+| $t$        | Time              |
+| $\phi$     | Phase angle       |
 
 ![What Is Amplitude, Frequency, and Phase? (Basic Signal Components) : MALMIJAL-M Blog](https://images.openai.com/static-rsc-4/zP414BDQdrKYPvhA5Bq8B1hQdEd3X2avhO0DZhj_W5EpT1ATzo95gYLdrOjjcHJ8UUcPrc0BIbzZ28zzZhxf_R4kI64zzmDSDS47JiNR1vsTqQpf0uek7PuB5S8oN7YiBU17D3iZQkwJKWDR73hmaPdojdWtGw1owS0B0muBp_4?purpose=inline)
 
@@ -1230,11 +1464,15 @@ Let's understand each component.
 
 The period is:
 
-\\[ T_0=\frac{2\pi}{\omega_0} \\]
+$$
+T_0=\frac{2\pi}{\omega_0}
+$$
 
 And frequency:
 
-\\[ f=\frac{\omega_0}{2\pi} \\]
+$$
+f=\frac{\omega_0}{2\pi}
+$$
 
 ### **8.3 Complex exponential signals**
 
@@ -1246,15 +1484,21 @@ The reason is that complex exponentials make mathematical analysis, especially F
 
 Euler's formula:
 
-\\[ \boxed{e^{j\theta}=\cos\theta+j\sin\theta} \\]
+$$
+\boxed{e^{j\theta}=\cos\theta+j\sin\theta}
+$$
 
 Where:
 
-\\[ j=\sqrt{-1} \\]
+$$
+j=\sqrt{-1}
+$$
 
 For a complex sinusoidal exponential:
 
-\\[ e^{j\omega t} =\cos(\omega t)+j\sin(\omega t) \\]
+$$
+e^{j\omega t} =\cos(\omega t)+j\sin(\omega t)
+$$
 
 It contains both cosine and sine components.
 
@@ -1266,36 +1510,48 @@ It contains both cosine and sine components.
 
 - Horizontal axis: Real component.
 - Vertical axis: Imaginary component.
-- \\(\cos\theta\\): Real part.
-- \\(\sin\theta\\): Imaginary part.
+- $\cos\theta$: Real part.
+- $\sin\theta$: Imaginary part.
 
-As \\(\theta\\) changes, the point rotates around the unit circle.
+As $\theta$ changes, the point rotates around the unit circle.
 
 **Euler's formulas for sine and cosine:**
 
 From Euler's identity:
 
-\\[ e^{j\theta}=\cos\theta+j\sin\theta \\]
+$$
+e^{j\theta}=\cos\theta+j\sin\theta
+$$
 
 And:
 
-\\[ e^{-j\theta}=\cos\theta-j\sin\theta \\]
+$$
+e^{-j\theta}=\cos\theta-j\sin\theta
+$$
 
 Adding both equations:
 
-\\[ e^{j\theta}+e^{-j\theta}=2\cos\theta \\]
+$$
+e^{j\theta}+e^{-j\theta}=2\cos\theta
+$$
 
 Therefore:
 
-\\[ \boxed{ \cos\theta=\frac{e^{j\theta}+e^{-j\theta}}{2} } \\]
+$$
+\boxed{ \cos\theta=\frac{e^{j\theta}+e^{-j\theta}}{2} }
+$$
 
 Subtracting:
 
-\\[ e^{j\theta}-e^{-j\theta}=2j\sin\theta \\]
+$$
+e^{j\theta}-e^{-j\theta}=2j\sin\theta
+$$
 
 Therefore:
 
-\\[ \boxed{ \sin\theta=\frac{e^{j\theta}-e^{-j\theta}}{2j} } \\]
+$$
+\boxed{ \sin\theta=\frac{e^{j\theta}-e^{-j\theta}}{2j} }
+$$
 
 These two formulas are extremely important for Fourier Series and Fourier Transform.
 
@@ -1303,29 +1559,39 @@ These two formulas are extremely important for Fourier Series and Fourier Transf
 
 Your IIT slides also introduce:
 
-\\[ x(t)=Ce^{\alpha t} \\]
+$$
+x(t)=Ce^{\alpha t}
+$$
 
 Let:
 
-\\[ C=Ae^{j\phi} \\]
+$$
+C=Ae^{j\phi}
+$$
 
 And:
 
-\\[ \alpha=\sigma+j\omega \\]
+$$
+\alpha=\sigma+j\omega
+$$
 
 Then:
 
-\\[ x(t)=Ae^{j\phi}e^{(\sigma+j\omega)t} \\]
+$$
+x(t)=Ae^{j\phi}e^{(\sigma+j\omega)t}
+$$
 
 Separating the real and imaginary parts:
 
-\\[ \boxed{ x(t)=Ae^{\sigma t} [\cos(\omega t+\phi)+j\sin(\omega t+\phi)] } \\]
+$$
+\boxed{ x(t)=Ae^{\sigma t} [\cos(\omega t+\phi)+j\sin(\omega t+\phi)] }
+$$
 
 Here:
 
-- \\(\sigma\\) controls growth or decay.
-- \\(\omega\\) controls oscillation.
-- \\(\phi\\) controls phase.
+- $\sigma$ controls growth or decay.
+- $\omega$ controls oscillation.
+- $\phi$ controls phase.
 
 This is an important generalization of exponential and sinusoidal signals.
 
@@ -1353,13 +1619,17 @@ This is exactly the idea behind a unit step signal.
 
 The continuous-time unit step is represented by:
 
-\\[ \boxed{u(t)} \\]
+$$
+\boxed{u(t)}
+$$
 
 Its mathematical definition is:
 
-\\[ u(t)= \begin{cases} 0,&t<0\\\ 1,&t>0 \end{cases} \\]
+$$
+u(t)= \begin{cases} 0,&t<0\\\ 1,&t>0 \end{cases}
+$$
 
-The value at \\(t=0\\) is convention-dependent. A common convention is \\(u(0)=1/2\\), though some engineering contexts use 0 or 1.
+The value at $t=0$ is convention-dependent. A common convention is $u(0)=1/2$, though some engineering contexts use 0 or 1.
 
 ![Sistemas y Señales](https://images.openai.com/static-rsc-4/T-7unV5Sd_pYSyghG16cHw6660kqAnHaVkpFd1QcqMXOgvY5FlC6nOca3kCIzQXFgDM2a4PDck9yjzTNDqnX2D2C24QpYFvjY5fOHIYJDQt1OhysiEPjHw8kiAxgZ7ugVqLCTRwvy6Oo_1ulfaewiRWATQ9UiKfky5budsviN2Q?purpose=inline)
 
@@ -1367,7 +1637,9 @@ The value at \\(t=0\\) is convention-dependent. A common convention is \\(u(0)=1
 
 **Discrete-time unit step:**
 
-\\[ \boxed{ u[n]= \begin{cases} 0,&n<0\\\ 1,&n\geq0 \end{cases} } \\]
+$$
+\boxed{ u[n]= \begin{cases} 0,&n<0\\\ 1,&n\geq0 \end{cases} }
+$$
 
 ![digital signal processing - notes 0 - basics](https://images.openai.com/static-rsc-4/2JCavuki-CujLexjyP5C0vV3sq19VCnOsEkoeW9DfLg05K9ZWWL0KRXZkZXG2r4eDaM5vga1v4AGuCKT6bNQD80zck7Ilvt180AllAQd0zpXl5pmnFmnc235rTC8vUURrk3mbdYJTL3fjL-ai8_Ed4UR7wdEdlbugCiEnsh8WLs?purpose=inline)
 
@@ -1375,21 +1647,27 @@ The value at \\(t=0\\) is convention-dependent. A common convention is \\(u(0)=1
 
 ### **9.2 Shifted unit step**
 
-What happens if we switch the light ON at time \\(t=3\\)?
+What happens if we switch the light ON at time $t=3$?
 
 We use:
 
-\\[ \boxed{u(t-3)} \\]
+$$
+\boxed{u(t-3)}
+$$
 
 This means:
 
-\\[ u(t-3)= \begin{cases} 0,&t<3\\\ 1,&t\geq3 \end{cases} \\]
+$$
+u(t-3)= \begin{cases} 0,&t<3\\\ 1,&t\geq3 \end{cases}
+$$
 
 Similarly:
 
-\\[ u(t+3) \\]
+$$
+u(t+3)
+$$
 
-means the step occurs at \\(t=-3\\).
+means the step occurs at $t=-3$.
 
 ### **9.3 Unit impulse signal**
 
@@ -1401,17 +1679,23 @@ It happens at one instant and has an extremely short duration.
 
 The ideal unit impulse is represented by:
 
-\\[ \boxed{\delta(t)} \\]
+$$
+\boxed{\delta(t)}
+$$
 
 In continuous time, the Dirac delta has two defining properties:
 
 **Property 1:**
 
-\\[ \delta(t)=0,\quad t\neq0 \\]
+$$
+\delta(t)=0,\quad t\neq0
+$$
 
 **Property 2:**
 
-\\[ \boxed{ \int\_{-\infty}^{\infty}\delta(t)\\,dt=1 } \\]
+$$
+\boxed{ \int_{-\infty}^{\infty}\delta(t)\,dt=1 }
+$$
 
 Think of it as an idealized pulse concentrated at one instant, with unit area.
 
@@ -1427,11 +1711,15 @@ The discrete-time impulse is simpler.
 
 It is represented by:
 
-\\[ \boxed{\delta[n]} \\]
+$$
+\boxed{\delta[n]}
+$$
 
 And defined as:
 
-\\[ \delta[n]= \begin{cases} 1,&n=0\\\ 0,&n\neq0 \end{cases} \\]
+$$
+\delta[n]= \begin{cases} 1,&n=0\\\ 0,&n\neq0 \end{cases}
+$$
 
 ![digital signal processing - notes 0 - basics](https://images.openai.com/static-rsc-4/P7iEIAhamNliHnPj0F8CKpK9gmzUsdtTLnOJ2a90DeQKWer-e5Y57omfOuqBM_fOvu6BrNhNvk2U3N7ByrBOtgXxj8CvM7YVlTwBHy0QrhzPQUj4tt_b8T_jNRYYjJiUjW1LDsFWy7jVt65djTyqHA5i3csDf9_LeSqekA_xNF0?purpose=inline)
 
@@ -1439,22 +1727,26 @@ And defined as:
 
 Notice the difference:
 
-- Discrete impulse: Value is exactly 1 at \\(n=0\\).
+- Discrete impulse: Value is exactly 1 at $n=0$.
 - Continuous Dirac impulse: Has unit area and is not an ordinary finite-valued function.
 
 ### **9.5 Shifted impulse**
 
 For a discrete-time impulse:
 
-\\[ \delta[n-n_0] \\]
+$$
+\delta[n-n_0]
+$$
 
-The impulse occurs at \\(n=n_0\\).
+The impulse occurs at $n=n_0$.
 
 Example:
 
-\\[ \delta[n-3] \\]
+$$
+\delta[n-3]
+$$
 
-This has value 1 at \\(n=3\\), and zero everywhere else.
+This has value 1 at $n=3$, and zero everywhere else.
 
 ### **9.6 Relationship between unit step and unit impulse**
 
@@ -1462,7 +1754,9 @@ This is an important relationship.
 
 For discrete-time signals:
 
-\\[ \boxed{\delta[n]=u[n]-u[n-1]} \\]
+$$
+\boxed{\delta[n]=u[n]-u[n-1]}
+$$
 
 Why?
 
@@ -1475,31 +1769,39 @@ Let's compare the values:
 | 1  | 1    | 1      | 0          |
 | 2  | 1    | 1      | 0          |
 
-Only at \\(n=0\\) do we get 1.
+Only at $n=0$ do we get 1.
 
 Therefore, the result is the unit impulse.
 
 For continuous time, the corresponding relationship is:
 
-\\[ \boxed{\delta(t)=\frac{du(t)}{dt}} \\]
+$$
+\boxed{\delta(t)=\frac{du(t)}{dt}}
+$$
 
 And:
 
-\\[ \boxed{ u(t)=\int\_{-\infty}^{t}\delta(\tau)d\tau } \\]
+$$
+\boxed{ u(t)=\int_{-\infty}^{t}\delta(\tau)d\tau }
+$$
 
 ### **9.7 Impulse sampling property**
 
-Suppose we have a signal \\(x(t)\\).
+Suppose we have a signal $x(t)$.
 
-Multiplying it by an impulse at \\(t=t_0\\) gives:
+Multiplying it by an impulse at $t=t_0$ gives:
 
-\\[ \boxed{ x(t)\delta(t-t_0) =x(t_0)\delta(t-t_0) } \\]
+$$
+\boxed{ x(t)\delta(t-t_0) =x(t_0)\delta(t-t_0) }
+$$
 
 The impulse picks out the value of the signal at the location where the impulse occurs.
 
 Integrating:
 
-\\[ \boxed{ \int\_{-\infty}^{\infty} x(t)\delta(t-t_0)dt=x(t_0) } \\]
+$$
+\boxed{ \int_{-\infty}^{\infty} x(t)\delta(t-t_0)dt=x(t_0) }
+$$
 
 This is called the **sifting property** of the Dirac delta.
 
@@ -1511,23 +1813,23 @@ These are the formulas from Part 1 that you should keep handy.
 
 | Concept                       | Formula                                                        |
 | ----------------------------- | -------------------------------------------------------------- |
-| Continuous-time signal        | \\(x(t)\\)                                                     |
-| Discrete-time signal          | \\(x[n]\\)                                                     |
-| Continuous-time energy        | \\(\int\_{-\infty}^{\infty}\|x(t)\|^2dt\\)                     |
-| Discrete-time energy          | \\(\sum\_{n=-\infty}^{\infty}\|x[n]\|^2\\)                     |
-| Continuous-time average power | \\(\lim\_{T\to\infty}\frac{1}{2T}\int\_{-T}^{T}\|x(t)\|^2dt\\) |
-| Periodic CT signal            | \\(x(t+T_0)=x(t)\\)                                            |
-| Periodic DT signal            | \\(x[n+N]=x[n]\\)                                              |
-| Frequency                     | \\(f=1/T_0\\)                                                  |
-| Angular frequency             | \\(\omega_0=2\pi/T_0\\)                                        |
-| Even signal                   | \\(x(-t)=x(t)\\)                                               |
-| Odd signal                    | \\(x(-t)=-x(t)\\)                                              |
-| Even component                | \\(\frac{x(t)+x(-t)}{2}\\)                                     |
-| Odd component                 | \\(\frac{x(t)-x(-t)}{2}\\)                                     |
-| Euler's identity              | \\(e^{j\theta}=\cos\theta+j\sin\theta\\)                       |
-| Unit step                     | \\(u(t)\\)                                                     |
-| Unit impulse                  | \\(\delta(t)\\)                                                |
-| Step-impulse relationship     | \\(\delta(t)=du(t)/dt\\)                                       |
+| Continuous-time signal        | $x(t)$                                                     |
+| Discrete-time signal          | $x[n]$                                                     |
+| Continuous-time energy        | $\int_{-\infty}^{\infty}\|x(t)\|^2dt$                     |
+| Discrete-time energy          | $\sum_{n=-\infty}^{\infty}\|x[n]\|^2$                     |
+| Continuous-time average power | $\lim_{T\to\infty}\frac{1}{2T}\int_{-T}^{T}\|x(t)\|^2dt$ |
+| Periodic CT signal            | $x(t+T_0)=x(t)$                                            |
+| Periodic DT signal            | $x[n+N]=x[n]$                                              |
+| Frequency                     | $f=1/T_0$                                                  |
+| Angular frequency             | $\omega_0=2\pi/T_0$                                        |
+| Even signal                   | $x(-t)=x(t)$                                               |
+| Odd signal                    | $x(-t)=-x(t)$                                              |
+| Even component                | $\frac{x(t)+x(-t)}{2}$                                     |
+| Odd component                 | $\frac{x(t)-x(-t)}{2}$                                     |
+| Euler's identity              | $e^{j\theta}=\cos\theta+j\sin\theta$                       |
+| Unit step                     | $u(t)$                                                     |
+| Unit impulse                  | $\delta(t)$                                                |
+| Step-impulse relationship     | $\delta(t)=du(t)/dt$                                       |
 
 ## **Chapter 11 – Knowledge Check**
 
