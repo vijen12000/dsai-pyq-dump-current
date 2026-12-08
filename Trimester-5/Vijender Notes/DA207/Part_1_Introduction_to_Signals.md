@@ -1,12 +1,8 @@
-# **DA207 – Signals and Systems: Detailed Study Notes**
-
-We'll prepare a comprehensive set of study notes for the entire DA207 syllabus, using your IIT Guwahati lecture material as the primary reference and reputable online educational resources to supplement it.
-
-The teaching approach will be **from absolute zero to university-level understanding**. I'll explain every concept as if teaching a five-year-old initially, then gradually introduce the mathematical and engineering terminology.
+# **DA207 – Signals and Systems: Study Notes**
 
 You won't need prior knowledge of Signals and Systems to follow these notes.
 
-## **How I'll prepare your notes**
+## **How I'll prepare notes**
 
 Every topic will follow this structure:
 
@@ -63,7 +59,7 @@ It cannot directly understand sound as humans do. We represent the sound using n
 
 That representation is called a **signal**.
 
-[Tại Sao Micro Không Dây Bị Rè? Hướng Dẫn Cách Sửa Lỗi Chi Tiết](https://images.openai.com/static-rsc-4/w0K5MZN2lS1lzwXpUPLI3-LUcJWMsZ6zH_3Q75onohpdgCKHUNTctCtr8kM3KNkVcJWoPGvuA-P_bJ7TVOJ6Jxk2Eg_EeRx63KMrWSZPzW2usIS66gbIVqIIuKMDClPZgwv0FCKXWL_14ay8-VUqZDQjNWyw7-Khcrbuh1ShNPU?purpose=inline)
+![Tại Sao Micro Không Dây Bị Rè? Hướng Dẫn Cách Sửa Lỗi Chi Tiết](https://images.openai.com/static-rsc-4/w0K5MZN2lS1lzwXpUPLI3-LUcJWMsZ6zH_3Q75onohpdgCKHUNTctCtr8kM3KNkVcJWoPGvuA-P_bJ7TVOJ6Jxk2Eg_EeRx63KMrWSZPzW2usIS66gbIVqIIuKMDClPZgwv0FCKXWL_14ay8-VUqZDQjNWyw7-Khcrbuh1ShNPU?purpose=inline)
 
 [thienvu.com.vn](https://thienvu.com.vn/tai-sao-micro-khong-day-bi-re-huong-dan-sua-loi-chi-tiet?srsltid=AfmBOook0VIuJaEqAy8j6QUfmrKgU9KC_D7UVl1tzWX_xFlAHdQqC1NU\&utm_source=chatgpt.com)
 
@@ -88,25 +84,25 @@ For DA207, we will primarily study signals that depend on one independent variab
 
 ### **1.2 Real-world examples of signals**
 
-[On-Device Speech Recognition Privacy - Hello Diary Blog](https://images.openai.com/static-rsc-4/rAZul-5X4ezDPGahSoq56qG6KZs7Po0F1L9fp6zCLe5xFjXsQQ0ie0QmdGehfY8StcZHC3uWLgZhQ0QdSvVKVDqFNgjYn-DAGbb596xfB2cjMF33Co2OY6AeN8Z6CYldha2o62ycFLGUsRYnE9ujpKaKgjWGOVLL8UpnYvl5o24?purpose=inline)
+![On-Device Speech Recognition Privacy - Hello Diary Blog](https://images.openai.com/static-rsc-4/rAZul-5X4ezDPGahSoq56qG6KZs7Po0F1L9fp6zCLe5xFjXsQQ0ie0QmdGehfY8StcZHC3uWLgZhQ0QdSvVKVDqFNgjYn-DAGbb596xfB2cjMF33Co2OY6AeN8Z6CYldha2o62ycFLGUsRYnE9ujpKaKgjWGOVLL8UpnYvl5o24?purpose=inline)
 
 **1. Speech signal**
 
 Represents how the sound pressure or microphone voltage changes as someone speaks.
 
-[心电图仪（ECG）液晶显示屏幕供应-立煌科技](https://images.openai.com/static-rsc-4/7tMAFEfSKXhYAdHP5P_VMnktzaswW_M6ybFabkZbutOHFXyQsouTkRmmP8suMbVwOfxk23vHBZD2JbHkJIfXiJ21sgYy5-39uxSB_zc39Lk9L5nP-MsyG3u4IaYkB2gzucGTxGPFRyikw8KlibGb1zpDi_odaT9nJUfa-DedBWM?purpose=inline)
+![心电图仪（ECG）液晶显示屏幕供应-立煌科技](https://images.openai.com/static-rsc-4/7tMAFEfSKXhYAdHP5P_VMnktzaswW_M6ybFabkZbutOHFXyQsouTkRmmP8suMbVwOfxk23vHBZD2JbHkJIfXiJ21sgYy5-39uxSB_zc39Lk9L5nP-MsyG3u4IaYkB2gzucGTxGPFRyikw8KlibGb1zpDi_odaT9nJUfa-DedBWM?purpose=inline)
 
 **2. ECG signal**
 
 Represents the electrical activity of the heart over time.
 
-[Line Chart: Structure, Uses, How to Read & Trade](https://images.openai.com/static-rsc-4/aen9lUBp2l26MFQOcEtSsfQFyBOk8OuZx-pT7_Y81WTHHKLrfTAX-SJVk1RnydkSjUvCsizbJXQIY7Llx4UrOp_3Aaq8gGTDMyg_l1OUOkvFOOq8jK6xJ2LQ1E2L2Da-xt-PK8634Ziuu-3ns4YUIRj-Ectfz7VtM5G1K7wZ8ag?purpose=inline)
+![Line Chart: Structure, Uses, How to Read & Trade](https://images.openai.com/static-rsc-4/aen9lUBp2l26MFQOcEtSsfQFyBOk8OuZx-pT7_Y81WTHHKLrfTAX-SJVk1RnydkSjUvCsizbJXQIY7Llx4UrOp_3Aaq8gGTDMyg_l1OUOkvFOOq8jK6xJ2LQ1E2L2Da-xt-PK8634Ziuu-3ns4YUIRj-Ectfz7VtM5G1K7wZ8ag?purpose=inline)
 
 **3. Stock market signal**
 
 Represents how a stock price or market index changes over time.
 
-[TagPlus-TH,Digital Thermometer](https://images.openai.com/static-rsc-4/ioe3oNhGkCLfq3re5eNXgdRJO72jcBFU3D02dU9JechTwOTTCBpOyNnueF--x6fyVhPL-c4hsFsR2JA5qx7S4t6yboUQA_224vz2PNckfvxZtiayaUHdaSm4LUyejUAf2P6HymsuLFeMOoMxTh5ceTcJ4_SoyDaFVebpTkp_cU0?purpose=inline)
+![TagPlus-TH,Digital Thermometer](https://images.openai.com/static-rsc-4/ioe3oNhGkCLfq3re5eNXgdRJO72jcBFU3D02dU9JechTwOTTCBpOyNnueF--x6fyVhPL-c4hsFsR2JA5qx7S4t6yboUQA_224vz2PNckfvxZtiayaUHdaSm4LUyejUAf2P6HymsuLFeMOoMxTh5ceTcJ4_SoyDaFVebpTkp_cU0?purpose=inline)
 
 **4. Temperature signal**
 
@@ -198,7 +194,7 @@ Mathematically:
 
 This means time can take any real value within the signal's domain.
 
-[How do Analog to Digital Converters (ADCs) work? | CircuitBread](https://images.openai.com/static-rsc-4/A1cS9pLhmep6lV_V8YB5LqUhjfM1XPeub8gi7WVEuASOWqgOcp2U-ZukrTM80z02drg-3uGTZaYx8ve_FtQ995uzmyTA01-r5GZDNC6bPnLVU66DjMJ9kI5aJ2jNL2daYrJ_pSGbkIZlHA8hEQYnnXoH9Rr5uqW9pxOpBw0cfJ4?purpose=inline)
+![How do Analog to Digital Converters (ADCs) work? | CircuitBread](https://images.openai.com/static-rsc-4/A1cS9pLhmep6lV_V8YB5LqUhjfM1XPeub8gi7WVEuASOWqgOcp2U-ZukrTM80z02drg-3uGTZaYx8ve_FtQ995uzmyTA01-r5GZDNC6bPnLVU66DjMJ9kI5aJ2jNL2daYrJ_pSGbkIZlHA8hEQYnnXoH9Rr5uqW9pxOpBw0cfJ4?purpose=inline)
 
 [circuitbread.com](https://www.circuitbread.com/ee-faq/how-do-analog-to-digital-converters-adcs-work?utm_source=chatgpt.com)
 
@@ -236,7 +232,7 @@ Mathematically:
 
 The index \\(n\\) is an integer.
 
-[Discrete time signals in Discrete Mathematics - Tpoint Tech](https://images.openai.com/static-rsc-4/ifRnb7TYOQLbHC3j3f7VpVxP5HqGJlsK5PdqtdV_HtHj7xXH26GmxdxvbnTrCAWu_u9EJxNZN5zdGRijJe_wbD8DixJ8lwhvNR9UQtYwKua5UhffvzW8dslbzuuZR-qmZkSeNO1y2AechY4g4eofqqEWQW0ZQ5Vm2kP1f7ySt-c?purpose=inline)
+![Discrete time signals in Discrete Mathematics - Tpoint Tech](https://images.openai.com/static-rsc-4/ifRnb7TYOQLbHC3j3f7VpVxP5HqGJlsK5PdqtdV_HtHj7xXH26GmxdxvbnTrCAWu_u9EJxNZN5zdGRijJe_wbD8DixJ8lwhvNR9UQtYwKua5UhffvzW8dslbzuuZR-qmZkSeNO1y2AechY4g4eofqqEWQW0ZQ5Vm2kP1f7ySt-c?purpose=inline)
 
 [tpointtech.com](https://www.tpointtech.com/discrete-time-signals-in-discrete-mathematics?utm_source=chatgpt.com)
 
@@ -328,7 +324,7 @@ There are two independent questions:
 
 Analog-type
 
-[Trigonometry Without Pain](https://images.openai.com/static-rsc-4/yStjAPhOerjSDWPY5SA7WL79yr5-HKZ8KlbXicCOI24axTlsZpJsS_o-6Fo3eDisfTha7-jeWjy7kd2J9sMx3ipshXMwU-vw59RgWMHlB_4MXvUe_stzKvX6WTFkT2wtmu05NyFUPdUH3CkVOvkIeEpIaW-Rk1KpRL0YSBBEibo?purpose=inline)
+![Trigonometry Without Pain](https://images.openai.com/static-rsc-4/yStjAPhOerjSDWPY5SA7WL79yr5-HKZ8KlbXicCOI24axTlsZpJsS_o-6Fo3eDisfTha7-jeWjy7kd2J9sMx3ipshXMwU-vw59RgWMHlB_4MXvUe_stzKvX6WTFkT2wtmu05NyFUPdUH3CkVOvkIeEpIaW-Rk1KpRL0YSBBEibo?purpose=inline)
 
 Example: Microphone voltage before sampling.
 
@@ -336,7 +332,7 @@ Example: Microphone voltage before sampling.
 
 Two-level signal
 
-[Learn About Fourier Coefficients - Technical Articles](https://images.openai.com/static-rsc-4/pTmv7D-p_3EQZH0v9KTIDFChBYQn6Vge0M1bf45SP_s17FtsM19_A4z31e2V71rgAqZkOcn7AILx_NpoRhfUNEkW3rXr0usLCu3lfZzF3BRSByel1Njc4m7H2CeSsaWv8pJMOcboUel-rh1_E77XvqeKE4xy8uJQ-NHxNShN2UA?purpose=inline)
+![Learn About Fourier Coefficients - Technical Articles](https://images.openai.com/static-rsc-4/pTmv7D-p_3EQZH0v9KTIDFChBYQn6Vge0M1bf45SP_s17FtsM19_A4z31e2V71rgAqZkOcn7AILx_NpoRhfUNEkW3rXr0usLCu3lfZzF3BRSByel1Njc4m7H2CeSsaWv8pJMOcboUel-rh1_E77XvqeKE4xy8uJQ-NHxNShN2UA?purpose=inline)
 
 Example: An ideal switching waveform.
 
@@ -344,7 +340,7 @@ Example: An ideal switching waveform.
 
 Sampled signal
 
-[Fourier Transform Notes](https://images.openai.com/static-rsc-4/K6MpIUBP70sQ7cEcw9xg9KwvoKMaiJ7UCC12D-UjSVyNaJl3Ku9c5wWj5Pyzyo3ex5Dd98qpvwil78Ni92qg818WI3iA1c09YshQ_8CChoyY1we_dyjd7jCZDawAAa4CSa1e_9OgwcJqnqfH4SF2p39CkWcuU97kIV3D1KSbS0I?purpose=inline)
+![Fourier Transform Notes](https://images.openai.com/static-rsc-4/K6MpIUBP70sQ7cEcw9xg9KwvoKMaiJ7UCC12D-UjSVyNaJl3Ku9c5wWj5Pyzyo3ex5Dd98qpvwil78Ni92qg818WI3iA1c09YshQ_8CChoyY1we_dyjd7jCZDawAAa4CSa1e_9OgwcJqnqfH4SF2p39CkWcuU97kIV3D1KSbS0I?purpose=inline)
 
 Example: Samples with unquantized amplitudes.
 
@@ -352,7 +348,7 @@ Example: Samples with unquantized amplitudes.
 
 Digital signal
 
-[Digital Modulation](https://images.openai.com/static-rsc-4/vnQyB-sGuV0_aoefLkoL94GlIzooIj8uquqkpCrsbHgwaxhgPfC1uxzuHaaU07J8dmElbaBzatcL_iB-veDgGP9l3QzWPb1994f8KCw0W6L3W_-dY2h2E1qNYSrcpqW28kg7RtvcF24_rlmoxqeh6VF90NMEtaOPXClm0igbTRw?purpose=inline)
+![Digital Modulation](https://images.openai.com/static-rsc-4/vnQyB-sGuV0_aoefLkoL94GlIzooIj8uquqkpCrsbHgwaxhgPfC1uxzuHaaU07J8dmElbaBzatcL_iB-veDgGP9l3QzWPb1994f8KCw0W6L3W_-dY2h2E1qNYSrcpqW28kg7RtvcF24_rlmoxqeh6VF90NMEtaOPXClm0igbTRw?purpose=inline)
 
 Example: Binary digital data.
 
@@ -624,7 +620,7 @@ This is called periodic behaviour.
 
 A signal is periodic if it repeats itself after a fixed interval of time.
 
-[2.6.5: Amplitude, Period, and Frequency - K12 LibreTexts](https://images.openai.com/static-rsc-4/r1TZ9KoEeplEWwPzy5NMPrwQMTlwAa2E7B4f1Ddj5ZPQZ7saNAAtA27g9I0rY6QjYmnZI8867e52NQd4BHgbglNhDe5KUvadwOk65GohpWbFomqKbzH3TL83J925vAQQ59Vbr4UA1wFplU78q9NXND0Kk4857NAZeA-f5sN1ZN0?purpose=inline)
+![2.6.5: Amplitude, Period, and Frequency - K12 LibreTexts](https://images.openai.com/static-rsc-4/r1TZ9KoEeplEWwPzy5NMPrwQMTlwAa2E7B4f1Ddj5ZPQZ7saNAAtA27g9I0rY6QjYmnZI8867e52NQd4BHgbglNhDe5KUvadwOk65GohpWbFomqKbzH3TL83J925vAQQ59Vbr4UA1wFplU78q9NXND0Kk4857NAZeA-f5sN1ZN0?purpose=inline)
 
 [k12.libretexts.org](https://k12.libretexts.org/Bookshelves/Mathematics/Trigonometry/02%3A_Trigonometric_Ratios/2.06%3A_Sine_and_Cosine_Graphs/2.6.05%3A_Amplitude_Period_and_Frequency?utm_source=chatgpt.com)
 
@@ -779,13 +775,13 @@ Therefore, the signal is not periodic.
 
 ### **4.6 Periodic versus aperiodic signals**
 
-[Chapter 4: Fourier Analysis and Continuous Fourier Transforms - Engineering LibreTexts](https://images.openai.com/static-rsc-4/4eH9KEf5ic0EzGaCK0cdkHYYurV9hjriFAYcJiU3ewkPsDb_Z_FTP6kG8g6MlBmnZXY146bOqFZfIIcRxv84M5463R12mAeX34W3fp_eQ2xCB0U5eHSRY4J89vKnkNfCSikFcDh9thre65a0NnzOgEtp6Xng2HRWt9Bp26tWC8o?purpose=inline)
+![Chapter 4: Fourier Analysis and Continuous Fourier Transforms - Engineering LibreTexts](https://images.openai.com/static-rsc-4/4eH9KEf5ic0EzGaCK0cdkHYYurV9hjriFAYcJiU3ewkPsDb_Z_FTP6kG8g6MlBmnZXY146bOqFZfIIcRxv84M5463R12mAeX34W3fp_eQ2xCB0U5eHSRY4J89vKnkNfCSikFcDh9thre65a0NnzOgEtp6Xng2HRWt9Bp26tWC8o?purpose=inline)
 
 **Periodic**
 
 Repeats after a fixed interval.
 
-[Periodic Waves](https://images.openai.com/static-rsc-4/1bJUun4DciVdsvu_Zc4ZTJmkIz35fCNXdp7CaT02FVe-74cbjjsPgUyEUI5Dj_JQCAjTvCim4WMEDeuQBUsAaArbGcoNNhhNyXM2ehgOMUwWCT0p9dsUlc2xXp_SgS8eiGy_QbRqmf2d-EeBytuj-thdKXKdLN8F-duqFi8DV10?purpose=inline)
+![Periodic Waves](https://images.openai.com/static-rsc-4/1bJUun4DciVdsvu_Zc4ZTJmkIz35fCNXdp7CaT02FVe-74cbjjsPgUyEUI5Dj_JQCAjTvCim4WMEDeuQBUsAaArbGcoNNhhNyXM2ehgOMUwWCT0p9dsUlc2xXp_SgS8eiGy_QbRqmf2d-EeBytuj-thdKXKdLN8F-duqFi8DV10?purpose=inline)
 
 **Aperiodic**
 
@@ -823,7 +819,7 @@ For discrete-time signals:
 
 \\[ \boxed{x[-n]=x[n]} \\]
 
-[Symmetry of the Graph of y = cos(t) – GeoGebra](https://images.openai.com/static-rsc-4/JCebP8KH8qgFrg3API5ipFrJnnSR5jzFvDie7B9iqJaPt9cA7oq6Nx5yOFRgwMuurYofhSe5y6aVdGQlOJ7DRWRLHN8NQOY_NOlTqw-HUOVD2hOAf8BZPPb5C-7INoDfC6d00Tje1wuBC_3bN5feG3NSc2yEJ84Ps_3LOS3P_rs?purpose=inline)
+![Symmetry of the Graph of y = cos(t) – GeoGebra](https://images.openai.com/static-rsc-4/JCebP8KH8qgFrg3API5ipFrJnnSR5jzFvDie7B9iqJaPt9cA7oq6Nx5yOFRgwMuurYofhSe5y6aVdGQlOJ7DRWRLHN8NQOY_NOlTqw-HUOVD2hOAf8BZPPb5C-7INoDfC6d00Tje1wuBC_3bN5feG3NSc2yEJ84Ps_3LOS3P_rs?purpose=inline)
 
 [geogebra.org](https://www.geogebra.org/m/HfwsSYk3?utm_source=chatgpt.com)
 
@@ -851,7 +847,7 @@ For discrete-time signals:
 
 \\[ \boxed{x[-n]=-x[n]} \\]
 
-[Funzioni goniometriche pari e dispari](https://images.openai.com/static-rsc-4/qWamT9aSvOERhLjwFOZWCQnU9ObvW_xmqRwqNzd-ZX4nnbTDf5eSMNIm6P_5Yn2PzohaVRJAqWtWlf-EZMs8A0EM4dStx5d9JPUwEWlPS7ZOzS0dyRLH598btw5XQ2CcQyxNbydOkCa9y6wuGiIFQ6bq3286DAaqSVb5cGAuap8?purpose=inline)
+![Funzioni goniometriche pari e dispari](https://images.openai.com/static-rsc-4/qWamT9aSvOERhLjwFOZWCQnU9ObvW_xmqRwqNzd-ZX4nnbTDf5eSMNIm6P_5Yn2PzohaVRJAqWtWlf-EZMs8A0EM4dStx5d9JPUwEWlPS7ZOzS0dyRLH598btw5XQ2CcQyxNbydOkCa9y6wuGiIFQ6bq3286DAaqSVb5cGAuap8?purpose=inline)
 
 [lezionidimatematica.net](https://www.lezionidimatematica.net/Angoli_goniometria/lezioni/angoli_goniometria_64.htm?utm_source=chatgpt.com)
 
@@ -976,7 +972,7 @@ Examples:
 - Random variations in communication channels.
 - Noise generated by electronic components.
 
-[2  Lab Session 1: Python’s Scientific Stack – 24BSE2113D- Partial Differential Equation, Transform and Optimization](https://images.openai.com/static-rsc-4/bfs7El1heNkBIOBuVsNz-8aiZsT_l0VkB-4DCFOyNdqlxtvxeTrrZMyloIRPL3DytBLwUmpDGR8l7VV4t_B-zmYw_h3Tjpso5AnpHky1xe1oq9OWp96zJLQcNCDIH3CrEYLsb9VLYkLE6r6dsFwh8wmCChcJVl6U5VYIYKXg99k?purpose=inline)
+![2  Lab Session 1: Python’s Scientific Stack – 24BSE2113D- Partial Differential Equation, Transform and Optimization](https://images.openai.com/static-rsc-4/bfs7El1heNkBIOBuVsNz-8aiZsT_l0VkB-4DCFOyNdqlxtvxeTrrZMyloIRPL3DytBLwUmpDGR8l7VV4t_B-zmYw_h3Tjpso5AnpHky1xe1oq9OWp96zJLQcNCDIH3CrEYLsb9VLYkLE6r6dsFwh8wmCChcJVl6U5VYIYKXg99k?purpose=inline)
 
 [sijuswamyresearch.github.io](https://sijuswamyresearch.github.io/PDE-T-and-OT/01-intro-python.html?utm_source=chatgpt.com)
 
@@ -1024,7 +1020,7 @@ After a delay of 2 seconds:
 
 The signal moves to the left.
 
-[What is the Time Shifting Operation on Signals?](https://images.openai.com/static-rsc-4/84IR-XM-c7vaAmDNzFvlskE4OoK04nJ0s2DF4tnAmbx54Zc6gDZ9gX_UJSREjw5ZwE39MOaYGZ2RqN-dDnlvO4ObLk5I6M1TxUTYSVXTJceoIQt11H9szHTE8ro9t7Y5O78UdD-bzc6NuyHECtT9Ft6n07FGjpXv-5lNVU6s6wA?purpose=inline)
+![What is the Time Shifting Operation on Signals?](https://images.openai.com/static-rsc-4/84IR-XM-c7vaAmDNzFvlskE4OoK04nJ0s2DF4tnAmbx54Zc6gDZ9gX_UJSREjw5ZwE39MOaYGZ2RqN-dDnlvO4ObLk5I6M1TxUTYSVXTJceoIQt11H9szHTE8ro9t7Y5O78UdD-bzc6NuyHECtT9Ft6n07FGjpXv-5lNVU6s6wA?purpose=inline)
 
 [tutorialspoint.com](https://www.tutorialspoint.com/signals_and_systems/what_is_the_time_shifting_operation_on_signals.htm?utm_source=chatgpt.com)
 
@@ -1077,7 +1073,7 @@ Example:
 
 The signal takes twice as long to complete the same variations.
 
-[4. operations of signals  | PPTX](https://images.openai.com/static-rsc-4/ihnR94SjdpJxxgnyM8bJdNuah4Q3pOqWTiNkvcMGckckRrVpHGqZTe8HwEwN1Yr0nSVVATn6hfb-2uXnT2D1Stwyn1osgM7QO2eAuALgBq424yfeubocoROYsqyquKAfnlu24dB_aoi4NFBem3QEB0OAEtTqM-HxY3A4Ry_8TQo?purpose=inline)
+![4. operations of signals  | PPTX](https://images.openai.com/static-rsc-4/ihnR94SjdpJxxgnyM8bJdNuah4Q3pOqWTiNkvcMGckckRrVpHGqZTe8HwEwN1Yr0nSVVATn6hfb-2uXnT2D1Stwyn1osgM7QO2eAuALgBq424yfeubocoROYsqyquKAfnlu24dB_aoi4NFBem3QEB0OAEtTqM-HxY3A4Ry_8TQo?purpose=inline)
 
 [slideshare.net](https://www.slideshare.net/slideshow/4-operations-of-signals/249786164?utm_source=chatgpt.com)
 
@@ -1093,7 +1089,7 @@ Imagine playing a recording backwards.
 
 That is the basic idea.
 
-[信号的基本操作 | 定义、示例与常见问题 | JoVE Core](https://images.openai.com/static-rsc-4/eikIrqSKUk7wW3O1CtBUmyF_Et_yyx-5_cvN7SamcPIrTEZ48p9FPcoAyDBzBdM77vU2vvuqPmSFsx4Wn1o8WzG4OHS9syLEU79lVHvgo-4X_MwLbB4Afi8T5O3eOwZoPCYIg9pAdooG_LQ4jfGOyLy40X1q8QV2CTK-OTKpg8o?purpose=inline)
+![信号的基本操作 | 定义、示例与常见问题 | JoVE Core](https://images.openai.com/static-rsc-4/eikIrqSKUk7wW3O1CtBUmyF_Et_yyx-5_cvN7SamcPIrTEZ48p9FPcoAyDBzBdM77vU2vvuqPmSFsx4Wn1o8WzG4OHS9syLEU79lVHvgo-4X_MwLbB4Afi8T5O3eOwZoPCYIg9pAdooG_LQ4jfGOyLy40X1q8QV2CTK-OTKpg8o?purpose=inline)
 
 [jove.com](https://www.jove.com/cn/science-education/v/16044/basic-operations-on-signals?utm_source=chatgpt.com)
 
@@ -1171,19 +1167,19 @@ Where:
 
 **Three important cases:**
 
-[8.2: Funciones exponenciales - LibreTexts Español](https://images.openai.com/static-rsc-4/JMjUhM4j2U_OJcYDwMWGstKIO2SKV7htuMppMFywfMr7joPKh2Ycu7myTuwEiF1hIzHQwnHQoPqfXL3g0ysZmfGjV8xzYEPwN1nDszidRBN1BRzOai1FDvtkKeukkYDV1tVS83kH-Cvd7UVXRJTdLwC9xarrpuQlhY3YQc5Yxec?purpose=inline)
+![8.2: Funciones exponenciales - LibreTexts Español](https://images.openai.com/static-rsc-4/JMjUhM4j2U_OJcYDwMWGstKIO2SKV7htuMppMFywfMr7joPKh2Ycu7myTuwEiF1hIzHQwnHQoPqfXL3g0ysZmfGjV8xzYEPwN1nDszidRBN1BRzOai1FDvtkKeukkYDV1tVS83kH-Cvd7UVXRJTdLwC9xarrpuQlhY3YQc5Yxec?purpose=inline)
 
 **Growth**
 
 \\(\alpha>0\\)
 
-[第四回-01 1階定数係数線形微分方程式](https://images.openai.com/static-rsc-4/BbLpQPm2ZAY3knKxm3-1SQBjgvrdNWQHKyM4H6pv4wSi9C9CnwrmDSqntux65xF_vQedXKGBr0NlkwgN4ETg-U_fsFJiohnyLmYD-cdut7XDQvTN_99kImiVCeqHpJLU19JxxRYSxjdnunlgKk9JrfMOdoju7YrHaPHVdOAZqaw?purpose=inline)
+![第四回-01 1階定数係数線形微分方程式](https://images.openai.com/static-rsc-4/BbLpQPm2ZAY3knKxm3-1SQBjgvrdNWQHKyM4H6pv4wSi9C9CnwrmDSqntux65xF_vQedXKGBr0NlkwgN4ETg-U_fsFJiohnyLmYD-cdut7XDQvTN_99kImiVCeqHpJLU19JxxRYSxjdnunlgKk9JrfMOdoju7YrHaPHVdOAZqaw?purpose=inline)
 
 **Decay**
 
 \\(\alpha<0\\)
 
-[Constant Function - Definition, Graph, Characteristics, Examples](https://images.openai.com/static-rsc-4/0N5v6wPGiREyUWCWQhCE9G74HMmeUDCoh0UZtq8qUnzWoRlp5lFlv-As9UbxR6ukTFi8VF4vKR98i8QOv94TiXpoBG7mioz-_jUcQPZqyqkxxK0SL5PDHe_11cVnpvdWz3d6nKSZ6j-i0oNHMfiK7jFVV8kXeR6DRD8aRYvLBSQ?purpose=inline)
+![Constant Function - Definition, Graph, Characteristics, Examples](https://images.openai.com/static-rsc-4/0N5v6wPGiREyUWCWQhCE9G74HMmeUDCoh0UZtq8qUnzWoRlp5lFlv-As9UbxR6ukTFi8VF4vKR98i8QOv94TiXpoBG7mioz-_jUcQPZqyqkxxK0SL5PDHe_11cVnpvdWz3d6nKSZ6j-i0oNHMfiK7jFVV8kXeR6DRD8aRYvLBSQ?purpose=inline)
 
 **Constant**
 
@@ -1222,7 +1218,7 @@ Let's understand each component.
 | \\(t\\)        | Time              |
 | \\(\phi\\)     | Phase angle       |
 
-[What Is Amplitude, Frequency, and Phase? (Basic Signal Components) : MALMIJAL-M Blog](https://images.openai.com/static-rsc-4/zP414BDQdrKYPvhA5Bq8B1hQdEd3X2avhO0DZhj_W5EpT1ATzo95gYLdrOjjcHJ8UUcPrc0BIbzZ28zzZhxf_R4kI64zzmDSDS47JiNR1vsTqQpf0uek7PuB5S8oN7YiBU17D3iZQkwJKWDR73hmaPdojdWtGw1owS0B0muBp_4?purpose=inline)
+![What Is Amplitude, Frequency, and Phase? (Basic Signal Components) : MALMIJAL-M Blog](https://images.openai.com/static-rsc-4/zP414BDQdrKYPvhA5Bq8B1hQdEd3X2avhO0DZhj_W5EpT1ATzo95gYLdrOjjcHJ8UUcPrc0BIbzZ28zzZhxf_R4kI64zzmDSDS47JiNR1vsTqQpf0uek7PuB5S8oN7YiBU17D3iZQkwJKWDR73hmaPdojdWtGw1owS0B0muBp_4?purpose=inline)
 
 [mmjal.com](https://mmjal.com/BLOG/?bmode=view\&idx=170257119\&utm_source=chatgpt.com)
 
@@ -1264,7 +1260,7 @@ It contains both cosine and sine components.
 
 **Understanding the complex plane**
 
-[Karmaşık Sayılarda sinus ve kosinus Fonksiyonları - Evrim Ağacı](https://images.openai.com/static-rsc-4/0e1vdpjc0vsZawZB78ApShU3LFaRtoYahA8VOE7yEv3FTMhZIZMEqH9hNAmSLFpPhRoyUs-E6gXMD4j1mXXslnEtIVSuKQH4C5DJi7EIq4I5AQmaLyXovdUTnb4l8n3EekfHU11HY0yu7JGOhUVR9z3-5ybbKTpfSXW40P9kKEs?purpose=inline)
+![Karmaşık Sayılarda sinus ve kosinus Fonksiyonları - Evrim Ağacı](https://images.openai.com/static-rsc-4/0e1vdpjc0vsZawZB78ApShU3LFaRtoYahA8VOE7yEv3FTMhZIZMEqH9hNAmSLFpPhRoyUs-E6gXMD4j1mXXslnEtIVSuKQH4C5DJi7EIq4I5AQmaLyXovdUTnb4l8n3EekfHU11HY0yu7JGOhUVR9z3-5ybbKTpfSXW40P9kKEs?purpose=inline)
 
 [evrimagaci.org](https://evrimagaci.org/blog/karmasik-sayilarda-sinus-ve-kosinus-fonksiyonlari-17414?utm_source=chatgpt.com)
 
@@ -1365,7 +1361,7 @@ Its mathematical definition is:
 
 The value at \\(t=0\\) is convention-dependent. A common convention is \\(u(0)=1/2\\), though some engineering contexts use 0 or 1.
 
-[Sistemas y Señales](https://images.openai.com/static-rsc-4/T-7unV5Sd_pYSyghG16cHw6660kqAnHaVkpFd1QcqMXOgvY5FlC6nOca3kCIzQXFgDM2a4PDck9yjzTNDqnX2D2C24QpYFvjY5fOHIYJDQt1OhysiEPjHw8kiAxgZ7ugVqLCTRwvy6Oo_1ulfaewiRWATQ9UiKfky5budsviN2Q?purpose=inline)
+![Sistemas y Señales](https://images.openai.com/static-rsc-4/T-7unV5Sd_pYSyghG16cHw6660kqAnHaVkpFd1QcqMXOgvY5FlC6nOca3kCIzQXFgDM2a4PDck9yjzTNDqnX2D2C24QpYFvjY5fOHIYJDQt1OhysiEPjHw8kiAxgZ7ugVqLCTRwvy6Oo_1ulfaewiRWATQ9UiKfky5budsviN2Q?purpose=inline)
 
 [control.fi-b.unam.mx](https://control.fi-b.unam.mx/papime_sys/aplicaciones.php?utm_source=chatgpt.com)
 
@@ -1373,7 +1369,7 @@ The value at \\(t=0\\) is convention-dependent. A common convention is \\(u(0)=1
 
 \\[ \boxed{ u[n]= \begin{cases} 0,&n<0\\\ 1,&n\geq0 \end{cases} } \\]
 
-[digital signal processing - notes 0 - basics](https://images.openai.com/static-rsc-4/2JCavuki-CujLexjyP5C0vV3sq19VCnOsEkoeW9DfLg05K9ZWWL0KRXZkZXG2r4eDaM5vga1v4AGuCKT6bNQD80zck7Ilvt180AllAQd0zpXl5pmnFmnc235rTC8vUURrk3mbdYJTL3fjL-ai8_Ed4UR7wdEdlbugCiEnsh8WLs?purpose=inline)
+![digital signal processing - notes 0 - basics](https://images.openai.com/static-rsc-4/2JCavuki-CujLexjyP5C0vV3sq19VCnOsEkoeW9DfLg05K9ZWWL0KRXZkZXG2r4eDaM5vga1v4AGuCKT6bNQD80zck7Ilvt180AllAQd0zpXl5pmnFmnc235rTC8vUURrk3mbdYJTL3fjL-ai8_Ed4UR7wdEdlbugCiEnsh8WLs?purpose=inline)
 
 [numoonchld.github.io](https://numoonchld.github.io/2019/06/30/dsp-notes-0-basics.html?utm_source=chatgpt.com)
 
@@ -1419,7 +1415,7 @@ In continuous time, the Dirac delta has two defining properties:
 
 Think of it as an idealized pulse concentrated at one instant, with unit area.
 
-[奈奎斯特采样定理推导(混叠现象) - 朱小勇 - 博客园](https://images.openai.com/static-rsc-4/3stlRr9BHZXdaCKRtO1_5A0HRrJ06_0H07WFpuF__7t9A-wVqm2GT5msmvQdJdeQA7i0mmdAwLzAiO0GR7jNOpOjsq9SrzrKpqOluyWpOgXN9p4qGpqRPukvTxeOQsYpgG_PWqNdYcMIVmghEhJIQx4RFmT-o-RigkWfViKcF_Y?purpose=inline)
+![奈奎斯特采样定理推导(混叠现象) - 朱小勇 - 博客园](https://images.openai.com/static-rsc-4/3stlRr9BHZXdaCKRtO1_5A0HRrJ06_0H07WFpuF__7t9A-wVqm2GT5msmvQdJdeQA7i0mmdAwLzAiO0GR7jNOpOjsq9SrzrKpqOluyWpOgXN9p4qGpqRPukvTxeOQsYpgG_PWqNdYcMIVmghEhJIQx4RFmT-o-RigkWfViKcF_Y?purpose=inline)
 
 [cnblogs.com](https://www.cnblogs.com/judes/p/17630861.html?utm_source=chatgpt.com)
 
@@ -1437,7 +1433,7 @@ And defined as:
 
 \\[ \delta[n]= \begin{cases} 1,&n=0\\\ 0,&n\neq0 \end{cases} \\]
 
-[digital signal processing - notes 0 - basics](https://images.openai.com/static-rsc-4/P7iEIAhamNliHnPj0F8CKpK9gmzUsdtTLnOJ2a90DeQKWer-e5Y57omfOuqBM_fOvu6BrNhNvk2U3N7ByrBOtgXxj8CvM7YVlTwBHy0QrhzPQUj4tt_b8T_jNRYYjJiUjW1LDsFWy7jVt65djTyqHA5i3csDf9_LeSqekA_xNF0?purpose=inline)
+![digital signal processing - notes 0 - basics](https://images.openai.com/static-rsc-4/P7iEIAhamNliHnPj0F8CKpK9gmzUsdtTLnOJ2a90DeQKWer-e5Y57omfOuqBM_fOvu6BrNhNvk2U3N7ByrBOtgXxj8CvM7YVlTwBHy0QrhzPQUj4tt_b8T_jNRYYjJiUjW1LDsFWy7jVt65djTyqHA5i3csDf9_LeSqekA_xNF0?purpose=inline)
 
 [numoonchld.github.io](https://numoonchld.github.io/2019/06/30/dsp-notes-0-basics.html?utm_source=chatgpt.com)
 
