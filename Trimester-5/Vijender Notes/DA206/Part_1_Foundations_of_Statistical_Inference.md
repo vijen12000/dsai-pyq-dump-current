@@ -2,17 +2,11 @@
 
 ## **Comprehensive detailed study notes | IIT Guwahati – B.Sc. Data Science & AI**
 
-IIT lecture material as primary reference
+I have used IIT lecture material as primary reference
 
 Beginner to advanced
 
 We will study this subject from absolute zero. Imagine I am explaining it to a five-year-old who has never studied statistics. I will introduce simple examples first, then gradually develop the mathematical concepts, derivations and IIT-level problem-solving techniques.
-
-I will use your uploaded IIT lecture slides (Modules 3–12) as the primary reference and supplement them with reliable statistical textbooks and online educational references.
-
-**Important:** These notes will follow your prescribed syllabus, not just the order of the uploaded slides. I will also point out mathematical details that need clarification or correction where necessary.
-
-# **PART 1 – UNDERSTANDING STATISTICAL INFERENCE**
 
 ## **Chapter 1. Introduction to Statistical Inference**
 
@@ -1221,7 +1215,7 @@ Chebyshev's Inequality
 
 Submit answers
 
-# **6. What comes next in DA-206?**
+# **6. What comes next?**
 
 We have established the foundations. The remaining syllabus requires substantial mathematical derivations and numerical practice.
 
